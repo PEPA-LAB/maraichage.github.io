@@ -560,32 +560,25 @@
     "text": "Ressources\n\n Fiche récapitulative (PDF)  Document complet  Données de la fiche (CSV)  Données brutes archivées (DOI)  Scripts d’analyse\n\nCiter cette fiche : Gaëlle Hanssens (mémoire 2025) (2025). Oyas pour le chou : à quelle distance les placer ?. Fiche PEPA Lab, UCLouvain."
   },
   {
-    "objectID": "themes.html",
-    "href": "themes.html",
-    "title": "Thèmes",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Maraîchage · PEPA Lab",
     "section": "",
-    "text": "Toutes les fiches, regroupées par thème et culture. Cliquez sur un thème à droite pour filtrer.\n\n\n\n\n\n\n   \n    \n    \n      Trier par\n      Ordre par défaut\n      \n        Fiche\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nFiche\n\n\n\nCulture\n\n\n\nSaison\n\n\n\nType\n\n\n\n\n\n\n\n\nCinq paillages en maraîchage bio : sol, eau et légumes\n\n\nÉpinard\n\n\n2025–2026\n\n\nMémoire\n\n\n\n\n\n\nConditions de travail en maraîchage : points durs et solutions\n\n\n \n\n\n2024–2025\n\n\nMémoire\n\n\n\n\n\n\nMesurer la viabilité des fermes maraîchères : 5 indicateurs\n\n\n \n\n\n2022\n\n\nArticle\n\n\n\n\n\n\nOyas pour le chou : à quelle distance les placer ?\n\n\nChou\n\n\n2025\n\n\nMémoire\n\n\n\n\n\n\nPaillages en maraîchage bio : bilan de la première année\n\n\nÉpinard\n\n\n2024–2025\n\n\nMémoire\n\n\n\n\n\n\nTomate sous tunnel : combien d’eau pour quel rendement ?\n\n\nTomate\n\n\n2024\n\n\nMémoire\n\n\n\n\n\n\nViabilité des maraîchers : canaux de vente et enjeux de filière\n\n\n \n\n\n2021–2022\n\n\nArticle\n\n\n\n\n\n\nAucun article correspondant"
+    "text": "Au PEPA Lab (Earth and Life Institute, UCLouvain), nous menons des essais en maraîchage sur les fermes universitaires de Lauzelle et de Marbaix : paillages, irrigation, santé du sol, variétés. La plupart de ces essais sont réalisés dans le cadre de mémoires de fin d’études.\nCe site rend ces résultats accessibles à tous : maraîcher·ères, conseiller·ères, étudiant·es et chercheur·ses. Vous y trouverez ce que nos essais ont montré, les méthodes pour refaire les mesures chez vous, et notre collection de tomates."
   },
   {
-    "objectID": "donnees.html",
-    "href": "donnees.html",
-    "title": "Données",
-    "section": "",
-    "text": "Type\nOù\nPourquoi\n\n\n\n\nDonnées résumées d’une fiche (&lt; 5 Mo)\nfiches/&lt;fiche&gt;/donnees.csv\nAlimentent les graphiques interactifs\n\n\nDonnées brutes complètes\nZenodo – communauté PEPA\nDOI citable, archivage pérenne, gros volumes\n\n\nMémoires et rapports\nDIAL UCLouvain ou documents/\nDocument de référence\n\n\n\nChaque fichier de données est accompagné d’un dictionnaire (dictionnaire.csv : colonne, unité, description). Licence par défaut : CC BY 4.0."
+    "objectID": "index.html#dernières-fiches-publiées",
+    "href": "index.html#dernières-fiches-publiées",
+    "title": "Maraîchage · PEPA Lab",
+    "section": "Dernières fiches publiées",
+    "text": "Dernières fiches publiées\n\n\n\n\n\n\nPublié\n×2,6de vitamine C dans les salades de la coop\n\n\nArticle · 2025\nVitamine C : les légumes de la coopérative face aux supermarchés\nLes salades de la coopérative contiennent 2,6 fois plus de vitamine C que celles des supermarchés ; pour la tomate, l'écart est de 20 %.\n\nTomate\nQualité nutritionnelleCommercialisationLaitue\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPublié\n6 sur 17fermes rentables au salaire minimum\n\n\nArticle · 2022\nMesurer la viabilité des fermes maraîchères : 5 indicateurs\nEn payant chaque travailleur au salaire minimum, 6 fermes sur 17 restent bénéficiaires ; serres, diversité des légumes et ancienneté vont avec une meilleure viabilité.\n\n\nÉconomie\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPublié\n97 %du chiffre d'affaires vendu en local\n\n\nArticle · 2021–2022\nViabilité des maraîchers : canaux de vente et enjeux de filière\nLes 18 maraîchers du Cœur de Condroz vendent 97 % de leur production localement, mais 4 sur 16 font moins de 11 € de chiffre d'affaires par heure.\n\n\nÉconomieCommercialisation\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\nAucun article correspondant\n\nToutes les fiches →"
   },
   {
-    "objectID": "donnees.html#où-sont-les-données",
-    "href": "donnees.html#où-sont-les-données",
-    "title": "Données",
-    "section": "",
-    "text": "Type\nOù\nPourquoi\n\n\n\n\nDonnées résumées d’une fiche (&lt; 5 Mo)\nfiches/&lt;fiche&gt;/donnees.csv\nAlimentent les graphiques interactifs\n\n\nDonnées brutes complètes\nZenodo – communauté PEPA\nDOI citable, archivage pérenne, gros volumes\n\n\nMémoires et rapports\nDIAL UCLouvain ou documents/\nDocument de référence\n\n\n\nChaque fichier de données est accompagné d’un dictionnaire (dictionnaire.csv : colonne, unité, description). Licence par défaut : CC BY 4.0."
-  },
-  {
-    "objectID": "fiches.html",
-    "href": "fiches.html",
-    "title": "Fiches d’essais",
-    "section": "",
-    "text": "Chaque fiche résume un essai en une page : question posée, dispositif, résultats clés et ce qu’il faut en retenir sur le terrain. Les mémoires complets et les données brutes sont accessibles depuis chaque fiche.\n\n\n\n\n\n\n\n\n\nÀ lire avant d’utiliser ces résultats. La plupart des fiches résument des mémoires de fin d’études : les essais portent en général sur une seule saison et un seul site, et n’ont pas été relus par des pairs comme un article scientifique. Ce sont des pistes à confirmer, pas des recommandations établies. Chaque fiche affiche son niveau de confiance : Préliminaire une saison, un mémoire · Consolidé confirmé sur plusieurs saisons ou sites · Publié publié dans une revue scientifique.\n\n\n\n\n\n   \n    \n    \n      Trier par\n      Ordre par défaut\n      \n        Date - Le plus ancien\n      \n      \n        Date - Le plus récent\n      \n      \n        Titre\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nPublié\n6 sur 17fermes rentables au salaire minimum\n\n\nArticle · 2022\nMesurer la viabilité des fermes maraîchères : 5 indicateurs\nEn payant chaque travailleur au salaire minimum, 6 fermes sur 17 restent bénéficiaires ; serres, diversité des légumes et ancienneté vont avec une meilleure viabilité.\n\n\nÉconomie\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPublié\n97 %du chiffre d'affaires vendu en local\n\n\nArticle · 2021–2022\nViabilité des maraîchers : canaux de vente et enjeux de filière\nLes 18 maraîchers du Cœur de Condroz vendent 97 % de leur production localement, mais 4 sur 16 font moins de 11 € de chiffre d'affaires par heure.\n\n\nÉconomieCommercialisation\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n18étapes critiques recensées\n\n\nMémoire · 2024–2025\nConditions de travail en maraîchage : points durs et solutions\nDans 14 fermes du Cœur de Condroz, la manutention et l'administratif pèsent le plus ; les maraîchers ont déjà mis en place 60 solutions concrètes.\n\n\nConditions de travailÉconomie\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n×4,6moins d'eau avec les oyas qu'à 100 %\n\n\nMémoire · 2024\nTomate sous tunnel : combien d'eau pour quel rendement ?\nAvec 4,6 fois moins d'eau, les oyas gardent 73 % du rendement médian ; l'irrigation complète reste la plus productive (3,2 kg/plant).\n\nTomate\nGestion de l'eau\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n−70 %d'eau avec un oya à 56 cm\n\n\nMémoire · 2025\nOyas pour le chou : à quelle distance les placer ?\nUn oya à 56 cm du chou économise 70 % d'eau ; 11 choux sur 12 restent commercialisables, pour un rendement commercialisable 10 % sous l'arrosage.\n\nChou\nGestion de l'eau\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n×6,4biomasse d'épinard : bâche vs miscanthus\n\n\nMémoire · 2024–2025\nPaillages en maraîchage bio : bilan de la première année\nDès la 1re année, la bâche donne 6 fois plus d'épinards que le miscanthus non travaillé, qui infiltre aussi l'eau le moins vite.\n\nÉpinard\nPaillageCouverts végétauxOignon\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n1,1score VESS sous BRF (1 = idéal)\n\n\nMémoire · 2025–2026\nCinq paillages en maraîchage bio : sol, eau et légumes\nLa bâche donne des épinards 4 fois plus lourds, mais le BRF a la meilleure structure de sol (VESS 1,1) et +87 % de biomasse microbienne.\n\nÉpinard\nPaillageCouverts végétauxLaitue\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\nAucun article correspondant"
+    "objectID": "index.html#participer",
+    "href": "index.html#participer",
+    "title": "Maraîchage · PEPA Lab",
+    "section": "Participer",
+    "text": "Participer\nVous êtes maraîcher·ère et vous avez une question de terrain qui pourrait devenir un essai ? Vous avez refait un de nos protocoles chez vous ? Nous voulons l’entendre. Les sujets de mémoire sont choisis chaque année en janvier–février : les questions reçues avant cette période peuvent devenir les essais de la saison suivante. Nous contacter."
   },
   {
     "objectID": "a-propos.html",
@@ -637,25 +630,81 @@
     "text": "Partenaires"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Maraîchage · PEPA Lab",
+    "objectID": "fiches.html",
+    "href": "fiches.html",
+    "title": "Fiches d’essais",
     "section": "",
-    "text": "Au PEPA Lab (Earth and Life Institute, UCLouvain), nous menons des essais en maraîchage sur les fermes universitaires de Lauzelle et de Marbaix : paillages, irrigation, santé du sol, variétés. La plupart de ces essais sont réalisés dans le cadre de mémoires de fin d’études.\nCe site rend ces résultats accessibles à tous : maraîcher·ères, conseiller·ères, étudiant·es et chercheur·ses. Vous y trouverez ce que nos essais ont montré, les méthodes pour refaire les mesures chez vous, et notre collection de tomates."
+    "text": "Chaque fiche résume un essai en une page : question posée, dispositif, résultats clés et ce qu’il faut en retenir sur le terrain. Les mémoires complets et les données brutes sont accessibles depuis chaque fiche.\n\n\n\n\n\n\n\n\n\nÀ lire avant d’utiliser ces résultats. La plupart des fiches résument des mémoires de fin d’études : les essais portent en général sur une seule saison et un seul site, et n’ont pas été relus par des pairs comme un article scientifique. Ce sont des pistes à confirmer, pas des recommandations établies. Chaque fiche affiche son niveau de confiance : Préliminaire une saison, un mémoire · Consolidé confirmé sur plusieurs saisons ou sites · Publié publié dans une revue scientifique.\n\n\n\n\n\n   \n    \n    \n      Trier par\n      Ordre par défaut\n      \n        Date - Le plus ancien\n      \n      \n        Date - Le plus récent\n      \n      \n        Titre\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nPublié\n×2,6de vitamine C dans les salades de la coop\n\n\nArticle · 2025\nVitamine C : les légumes de la coopérative face aux supermarchés\nLes salades de la coopérative contiennent 2,6 fois plus de vitamine C que celles des supermarchés ; pour la tomate, l'écart est de 20 %.\n\nTomate\nQualité nutritionnelleCommercialisationLaitue\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPublié\n6 sur 17fermes rentables au salaire minimum\n\n\nArticle · 2022\nMesurer la viabilité des fermes maraîchères : 5 indicateurs\nEn payant chaque travailleur au salaire minimum, 6 fermes sur 17 restent bénéficiaires ; serres, diversité des légumes et ancienneté vont avec une meilleure viabilité.\n\n\nÉconomie\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPublié\n97 %du chiffre d'affaires vendu en local\n\n\nArticle · 2021–2022\nViabilité des maraîchers : canaux de vente et enjeux de filière\nLes 18 maraîchers du Cœur de Condroz vendent 97 % de leur production localement, mais 4 sur 16 font moins de 11 € de chiffre d'affaires par heure.\n\n\nÉconomieCommercialisation\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n18étapes critiques recensées\n\n\nMémoire · 2024–2025\nConditions de travail en maraîchage : points durs et solutions\nDans 14 fermes du Cœur de Condroz, la manutention et l'administratif pèsent le plus ; les maraîchers ont déjà mis en place 60 solutions concrètes.\n\n\nConditions de travailÉconomie\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n×4,6moins d'eau avec les oyas qu'à 100 %\n\n\nMémoire · 2024\nTomate sous tunnel : combien d'eau pour quel rendement ?\nAvec 4,6 fois moins d'eau, les oyas gardent 73 % du rendement médian ; l'irrigation complète reste la plus productive (3,2 kg/plant).\n\nTomate\nGestion de l'eau\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n−70 %d'eau avec un oya à 56 cm\n\n\nMémoire · 2025\nOyas pour le chou : à quelle distance les placer ?\nUn oya à 56 cm du chou économise 70 % d'eau ; 11 choux sur 12 restent commercialisables, pour un rendement commercialisable 10 % sous l'arrosage.\n\nChou\nGestion de l'eau\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n×6,4biomasse d'épinard : bâche vs miscanthus\n\n\nMémoire · 2024–2025\nPaillages en maraîchage bio : bilan de la première année\nDès la 1re année, la bâche donne 6 fois plus d'épinards que le miscanthus non travaillé, qui infiltre aussi l'eau le moins vite.\n\nÉpinard\nPaillageCouverts végétauxOignon\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n1,1score VESS sous BRF (1 = idéal)\n\n\nMémoire · 2025–2026\nCinq paillages en maraîchage bio : sol, eau et légumes\nLa bâche donne des épinards 4 fois plus lourds, mais le BRF a la meilleure structure de sol (VESS 1,1) et +87 % de biomasse microbienne.\n\nÉpinard\nPaillageCouverts végétauxLaitue\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\nAucun article correspondant"
   },
   {
-    "objectID": "index.html#dernières-fiches-publiées",
-    "href": "index.html#dernières-fiches-publiées",
-    "title": "Maraîchage · PEPA Lab",
-    "section": "Dernières fiches publiées",
-    "text": "Dernières fiches publiées\n\n\n\n\n\n\nPublié\n6 sur 17fermes rentables au salaire minimum\n\n\nArticle · 2022\nMesurer la viabilité des fermes maraîchères : 5 indicateurs\nEn payant chaque travailleur au salaire minimum, 6 fermes sur 17 restent bénéficiaires ; serres, diversité des légumes et ancienneté vont avec une meilleure viabilité.\n\n\nÉconomie\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPublié\n97 %du chiffre d'affaires vendu en local\n\n\nArticle · 2021–2022\nViabilité des maraîchers : canaux de vente et enjeux de filière\nLes 18 maraîchers du Cœur de Condroz vendent 97 % de leur production localement, mais 4 sur 16 font moins de 11 € de chiffre d'affaires par heure.\n\n\nÉconomieCommercialisation\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\n\n\nPréliminaire\n18étapes critiques recensées\n\n\nMémoire · 2024–2025\nConditions de travail en maraîchage : points durs et solutions\nDans 14 fermes du Cœur de Condroz, la manutention et l'administratif pèsent le plus ; les maraîchers ont déjà mis en place 60 solutions concrètes.\n\n\nConditions de travailÉconomie\nPDF\nCSV\nDOI\nCode\n\n\n\n\n\nAucun article correspondant\n\nToutes les fiches →"
+    "objectID": "donnees.html",
+    "href": "donnees.html",
+    "title": "Données",
+    "section": "",
+    "text": "Type\nOù\nPourquoi\n\n\n\n\nDonnées résumées d’une fiche (&lt; 5 Mo)\nfiches/&lt;fiche&gt;/donnees.csv\nAlimentent les graphiques interactifs\n\n\nDonnées brutes complètes\nZenodo – communauté PEPA\nDOI citable, archivage pérenne, gros volumes\n\n\nMémoires et rapports\nDIAL UCLouvain ou documents/\nDocument de référence\n\n\n\nChaque fichier de données est accompagné d’un dictionnaire (dictionnaire.csv : colonne, unité, description). Licence par défaut : CC BY 4.0."
   },
   {
-    "objectID": "index.html#participer",
-    "href": "index.html#participer",
-    "title": "Maraîchage · PEPA Lab",
-    "section": "Participer",
-    "text": "Participer\nVous êtes maraîcher·ère et vous avez une question de terrain qui pourrait devenir un essai ? Vous avez refait un de nos protocoles chez vous ? Nous voulons l’entendre. Les sujets de mémoire sont choisis chaque année en janvier–février : les questions reçues avant cette période peuvent devenir les essais de la saison suivante. Nous contacter."
+    "objectID": "donnees.html#où-sont-les-données",
+    "href": "donnees.html#où-sont-les-données",
+    "title": "Données",
+    "section": "",
+    "text": "Type\nOù\nPourquoi\n\n\n\n\nDonnées résumées d’une fiche (&lt; 5 Mo)\nfiches/&lt;fiche&gt;/donnees.csv\nAlimentent les graphiques interactifs\n\n\nDonnées brutes complètes\nZenodo – communauté PEPA\nDOI citable, archivage pérenne, gros volumes\n\n\nMémoires et rapports\nDIAL UCLouvain ou documents/\nDocument de référence\n\n\n\nChaque fichier de données est accompagné d’un dictionnaire (dictionnaire.csv : colonne, unité, description). Licence par défaut : CC BY 4.0."
+  },
+  {
+    "objectID": "themes.html",
+    "href": "themes.html",
+    "title": "Thèmes",
+    "section": "",
+    "text": "Toutes les fiches, regroupées par thème et culture. Cliquez sur un thème à droite pour filtrer.\n\n\n\n\n\n\n   \n    \n    \n      Trier par\n      Ordre par défaut\n      \n        Fiche\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nFiche\n\n\n\nCulture\n\n\n\nSaison\n\n\n\nType\n\n\n\n\n\n\n\n\nCinq paillages en maraîchage bio : sol, eau et légumes\n\n\nÉpinard\n\n\n2025–2026\n\n\nMémoire\n\n\n\n\n\n\nConditions de travail en maraîchage : points durs et solutions\n\n\n \n\n\n2024–2025\n\n\nMémoire\n\n\n\n\n\n\nMesurer la viabilité des fermes maraîchères : 5 indicateurs\n\n\n \n\n\n2022\n\n\nArticle\n\n\n\n\n\n\nOyas pour le chou : à quelle distance les placer ?\n\n\nChou\n\n\n2025\n\n\nMémoire\n\n\n\n\n\n\nPaillages en maraîchage bio : bilan de la première année\n\n\nÉpinard\n\n\n2024–2025\n\n\nMémoire\n\n\n\n\n\n\nTomate sous tunnel : combien d’eau pour quel rendement ?\n\n\nTomate\n\n\n2024\n\n\nMémoire\n\n\n\n\n\n\nViabilité des maraîchers : canaux de vente et enjeux de filière\n\n\n \n\n\n2021–2022\n\n\nArticle\n\n\n\n\n\n\nVitamine C : les légumes de la coopérative face aux supermarchés\n\n\nTomate\n\n\n2025\n\n\nArticle\n\n\n\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "fiches/2025-vitamine-c-tomate-salade/index.html",
+    "href": "fiches/2025-vitamine-c-tomate-salade/index.html",
+    "title": "Vitamine C : les légumes de la coopérative face aux supermarchés",
+    "section": "",
+    "text": "AstuceRésultats publiés\n\n\n\nCes résultats ont été publiés dans une revue scientifique, après relecture par des pairs. Lire l'article"
+  },
+  {
+    "objectID": "fiches/2025-vitamine-c-tomate-salade/index.html#question",
+    "href": "fiches/2025-vitamine-c-tomate-salade/index.html#question",
+    "title": "Vitamine C : les légumes de la coopérative face aux supermarchés",
+    "section": "Question",
+    "text": "Question\nLes légumes de la coopérative contiennent-ils plus de vitamine C que ceux des supermarchés, et le bio fait-il une différence ? La question vient des maraîchers de la coopérative Maraîchers en Condroz et du Parc naturel Cœur de Condroz, dans le cadre d’une recherche-action participative. Les maraîchers avaient choisi les légumes et validé le protocole, en sachant que les résultats seraient publiés quels qu’ils soient."
+  },
+  {
+    "objectID": "fiches/2025-vitamine-c-tomate-salade/index.html#dispositif",
+    "href": "fiches/2025-vitamine-c-tomate-salade/index.html#dispositif",
+    "title": "Vitamine C : les légumes de la coopérative face aux supermarchés",
+    "section": "Dispositif",
+    "text": "Dispositif\n\n\n\n\n\n\n\nLieux d’achat\n5 fermes de la coopérative (3 bio de petite surface, 2 conventionnelles de moyenne surface) et 6 supermarchés dans un rayon de 20 km. Un supermarché qui vend du bio et du conventionnel compte pour deux lieux, soit 13 lieux en tout\n\n\nDates\n16 et 23 septembre 2025 ; salades de la coopérative récoltées le matin même\n\n\nLégumes\nTomate (ronde de préférence) et salade (feuille de chêne, mesclun, frisée, pommée, mélanges). Toutes d’origine belge ou néerlandaise, sans contrôle de la variété\n\n\nÉchantillons\n6 légumes par lieu et par semaine, regroupés deux à deux en 3 échantillons composites, soit 78 échantillons de tomate et 66 de salade\n\n\nMesures\nVitamine C totale (acide ascorbique + forme oxydée DHA) et acide ascorbique seul, dosés par HPLC (plateforme MOCA, UCLouvain), en mg/100 g de produit frais\n\n\nPrix\nPrix d’achat relevés pour estimer le coût de 110 mg de vitamine C (apport journalier recommandé)"
+  },
+  {
+    "objectID": "fiches/2025-vitamine-c-tomate-salade/index.html#résultats-clés",
+    "href": "fiches/2025-vitamine-c-tomate-salade/index.html#résultats-clés",
+    "title": "Vitamine C : les légumes de la coopérative face aux supermarchés",
+    "section": "Résultats clés",
+    "text": "Résultats clés\nSalade. Les salades de la coopérative contiennent en moyenne 2,65 fois plus de vitamine C totale que celles des supermarchés (p = 0,005). Les salades bio en contiennent 1,97 fois plus que les conventionnelles (p = 0,03). Les deux effets s’additionnent : la salade bio de la coopérative contient 13,2 mg/100 g en moyenne estimée, la salade conventionnelle de supermarché 2,5 mg/100 g (rapport ×5,2, p = 0,004). L’écart vient surtout de la forme oxydée (DHA) : l’acide ascorbique seul ne diffère pas significativement entre groupes.\nTomate. La tomate de la coopérative contient 20 % de vitamine C en plus que celle des supermarchés. C’est une tendance (p = 0,09). L’effet du bio dépend du circuit (interaction p = 0,03). Dans la coopérative, la tomate bio dépasse la conventionnelle (29,6 contre 21,7 mg/100 g). En supermarché, c’est l’inverse (19,4 contre 23,1 mg/100 g). La seule différence nette est entre tomates bio : coopérative ×1,53 par rapport au supermarché (p = 0,03). Les auteurs y voient un indice de « conventionnalisation » du bio dans les circuits longs, sans pouvoir le vérifier.\nPrix. Une salade coûtait en moyenne 2,68 € à la coopérative contre 1,91 € en supermarché. Mais pour obtenir 110 mg de vitamine C, il faut compter 6,33 € avec les salades de la coopérative et 12,01 € en supermarché. Pour la tomate, le coût est presque identique (1,85 € contre 1,92 €).\n\n\nCode\nd = FileAttachment(\"donnees.csv\").csv({typed: true})\nviewof legume = Inputs.radio([\"Salade\", \"Tomate\"], {value: \"Salade\", label: \"Légume\"})\nviewof mesure = Inputs.radio([\"Vitamine C totale\", \"Acide ascorbique\"], {value: \"Vitamine C totale\", label: \"Mesure\"})\nsel = d.filter(r =&gt; r.legume === legume && r.mesure === mesure && !r.flag)\n  .map((r, i) =&gt; ({...r, xpos: (r.production === \"Bio\" ? 0 : 1) + ((i * 0.6180339) % 1 - 0.5) * 0.5}))\nmoy = d3.flatRollup(sel, v =&gt; d3.mean(v, r =&gt; r.vitamine_c), r =&gt; r.circuit, r =&gt; r.production)\n  .map(([circuit, production, m]) =&gt; ({circuit, production, m, x: production === \"Bio\" ? 0 : 1}))\nPlot.plot({\n  width: 820, height: 400, marginTop: 45, marginBottom: 40, style: {fontSize: \"13px\"},\n  fx: {label: null, domain: [\"Coopérative (circuit court)\", \"Supermarché (circuit long)\"]},\n  x: {domain: [-0.6, 1.6], ticks: [0, 1], tickFormat: t =&gt; t === 0 ? \"Bio\" : \"Conventionnel\", label: null},\n  y: {label: `${mesure} (mg/100 g)`, grid: true, zero: true},\n  color: {domain: [\"Bio\", \"Conventionnel\"], range: [\"#2a7a4b\", \"#c9b37e\"], legend: true},\n  marks: [\n    Plot.rectY(moy, {fx: \"circuit\", x1: r =&gt; r.x - 0.4, x2: r =&gt; r.x + 0.4, y: \"m\", fill: \"production\", fillOpacity: 0.85,\n      title: r =&gt; `Moyenne ${r.production} : ${r.m.toFixed(1)} mg/100 g`}),\n    Plot.dot(sel, {fx: \"circuit\", x: \"xpos\", y: \"vitamine_c\", r: 3, fill: \"#333\", fillOpacity: 0.5,\n      title: r =&gt; `${r.lieu} · semaine ${r.semaine} · ${r.vitamine_c.toFixed(1)} mg/100 g`}),\n    Plot.ruleY([0])\n  ]\n})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBarres : moyenne brute des échantillons ; points : échantillons composites (survoler pour le lieu et la semaine). Les moyennes de l’article, estimées par le modèle, peuvent différer légèrement. Données : dépôt GitHub de l’article.\n\n\n\n\n\n\nPour aller plus loin : le mémoire d’Oriane Dallemagne (2026), à l’origine de l’étude · le code et les données originaux (GitHub) · Viabilité des maraîchers : canaux de vente, qui étudie la même coopérative"
+  },
+  {
+    "objectID": "fiches/2025-vitamine-c-tomate-salade/index.html#méthode-danalyse",
+    "href": "fiches/2025-vitamine-c-tomate-salade/index.html#méthode-danalyse",
+    "title": "Vitamine C : les légumes de la coopérative face aux supermarchés",
+    "section": "Méthode d’analyse",
+    "text": "Méthode d’analyse\nPour chaque légume, la concentration en vitamine C a été log-transformée puis analysée par un modèle linéaire mixte. Les effets fixes sont le circuit, le mode de production, leur interaction et la semaine. Les effets aléatoires sont le lieu et le lot (lieu × semaine), car les trois échantillons d’un même lot ne sont pas indépendants. Les effets ont été testés par ANOVA (degrés de liberté de Kenward-Roger), puis les groupes comparés deux à deux avec emmeans. Les résultats s’expriment donc en rapports (×2,65, +20 %). Le script de la fiche refait ces modèles à partir de donnees.csv et retrouve exactement les valeurs publiées."
+  },
+  {
+    "objectID": "fiches/2025-vitamine-c-tomate-salade/index.html#limites",
+    "href": "fiches/2025-vitamine-c-tomate-salade/index.html#limites",
+    "title": "Vitamine C : les légumes de la coopérative face aux supermarchés",
+    "section": "Limites",
+    "text": "Limites\n\nObservation, pas expérience. Les variétés, la maturité à la récolte et la durée de stockage n’étaient pas contrôlées, et ces informations n’existent pas pour les supermarchés. L’écart peut donc venir de la variété, de la fraîcheur ou des pratiques, sans qu’on puisse trancher.\nPetit échantillon : 5 fermes d’une seule coopérative, 6 supermarchés, 2 semaines en septembre. La variabilité entre lots d’un même lieu est forte. Plusieurs écarts ne sont que des tendances (p entre 0,05 et 0,1).\nUne seule vitamine et deux légumes. Le calcul de prix suppose des salades de 500 g de même taille partout. Il est tiré vers le haut par un mesclun à 13,75 €/kg (1,56 € par salade sans lui).\nLes résultats valent pour le Cœur de Condroz et ne se généralisent pas à toute la Wallonie."
+  },
+  {
+    "objectID": "fiches/2025-vitamine-c-tomate-salade/index.html#ressources",
+    "href": "fiches/2025-vitamine-c-tomate-salade/index.html#ressources",
+    "title": "Vitamine C : les légumes de la coopérative face aux supermarchés",
+    "section": "Ressources",
+    "text": "Ressources\n\n Fiche récapitulative (PDF)  Document complet  Données de la fiche (CSV)  Données brutes archivées (DOI)  Scripts d’analyse\n\nCiter cette fiche : Nicolas Biot, Rio Dallemagne, Emeline Dierge, Nicolas Dendoncker, Guillaume Lobet (article 2026) (2025). Vitamine C : les légumes de la coopérative face aux supermarchés. Fiche PEPA Lab, UCLouvain."
   },
   {
     "objectID": "fiches/2024-irrigation-tomate/index.html",
