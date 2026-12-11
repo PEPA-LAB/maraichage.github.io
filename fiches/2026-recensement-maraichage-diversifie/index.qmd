@@ -1,0 +1,111 @@
+---
+title: "Recensement 2026 du maraîchage diversifié en Wallonie et à Bruxelles"
+date: 2026-12-11
+annee: "2026"
+type: Synthèse
+statut: Consolidé
+categories: [Économie, Structure du secteur]
+keywords: [recensement, maraîchage diversifié, installation, surface cultivée, emploi, bio non certifié, priorités de recherche]
+kpi: "377"
+kpi_label: "fermes maraîchères diversifiées recensées"
+# image: photo.jpg                # [À COMPLÉTER : photo (sans visage identifiable sans accord)]
+# title-block-banner: photo.jpg
+resultat: "377 fermes maraîchères diversifiées dans 188 communes : la moitié cultivent moins d'1 ha, emploient 1 ETP ou moins, et se sont installées après 2019."
+auteurs: "Antoine Paris, Yannick Agnan, Guillaume Lobet (rapport 2026)"
+author:
+  - name: "Antoine Paris"
+    affiliation: "Earth and Life Institute – UCLouvain"
+  - name: "Yannick Agnan"
+    affiliation: "Earth and Life Institute – UCLouvain"
+  - name: "Guillaume Lobet"
+    affiliation: "PEPA Lab – UCLouvain"
+lieu: "Wallonie, Bruxelles et communes à facilités (188 communes)"
+ressources:
+  memoire: "https://doi.org/10.5281/zenodo.24588962"
+  donnees: "donnees.csv"
+  doi: "https://doi.org/10.5281/zenodo.XXXXXXX"
+  code: "analyse/analyse.R"
+---
+
+::: {.callout-tip appearance="simple" icon=false}
+## À retenir pour le terrain
+- **Le maraîchage diversifié, ce sont surtout de très petites fermes récentes.** La surface médiane est de 0,8 ha, la moitié des fermes ont 1 ETP rémunéré ou moins, et la moitié se sont installées après 2019.
+- **Le bio domine** : 66 % des fermes sont certifiées et 27 % suivent les principes du bio sans certification. Ces dernières sont nettement plus petites (75 % sous 0,7 ha), ce qui interroge l'adaptation de la prime « petit maraîchage diversifié en bio » aux très petites fermes.
+- **Les priorités de recherche citées par les maraîcher·ères** sont la santé des sols, les maladies et ravageurs, et le revenu.
+- C'est une première campagne : selon l'indicateur, l'information n'est connue que pour 48 à 77 % des fermes. **Votre ferme manque ou ses données ont changé ?** Complétez-les sur [recensement.maraichage-wallonie.be](https://recensement.maraichage-wallonie.be).
+:::
+
+## Question
+
+Combien de fermes maraîchères diversifiées compte-t-on en Wallonie, à Bruxelles et dans les communes à facilités, et à quoi ressemblent-elles (surface, emploi, ancienneté, mode de production) ? Les chiffres existants (Apaq-W, Collège des producteurs, Biowallonie) portent tous sur des périmètres différents. Ce recensement annuel veut devenir un **observatoire du maraîchage diversifié** : suivre les installations et les cessations, et rapprocher la recherche des maraîcher·ères.
+
+## Dispositif
+
+| | |
+|---|---|
+| Périmètre | Fermes produisant et vendant à titre professionnel **au moins 12 catégories de légumes** (critère inspiré de l'aide PAC « maraîchage diversifié sur petites surfaces »), bio ou non, quelle que soit leur taille |
+| Territoire | Wallonie, Bruxelles et les 6 communes à facilités |
+| Étapes | 1) Agrégation des listes existantes en ligne (nov. 2025 – janv. 2026, environ 340 fermes) ; 2) plateforme web où chaque ferme valide ou complète ses données ; 3) diffusion (newsletters, réseaux, presse) et validation par les communes, les GAL et les ceintures alimentaires (févr. – avr. 2026), environ 60 fermes de plus |
+| Données | Surface brute en légumes, ETP rémunérés et non rémunérés, année d'installation, mode de production, et une question ouverte sur les priorités de recherche |
+| Réponses | 201 fermes sur 377 ont validé leurs données ; selon l'indicateur, l'information est connue pour 181 à 294 fermes |
+
+## Résultats clés
+
+**377 fermes dans 188 communes.** Les provinces de Liège (95) et du Hainaut (91) en comptent le plus, devant Namur (64), le Brabant wallon (62) et le Luxembourg (45). Bruxelles en compte 15 et les communes à facilités 5. Quatorze communes ont confirmé n'avoir aucune ferme maraîchère diversifiée. Vingt-et-une fermes listées au départ ont signalé avoir cessé leur activité entre 2021 et 2026.
+
+**Des fermes petites et récentes.**
+
+- **Surface** : la surface médiane est de 0,80 ha (224 fermes connues), et moins de 10 % des fermes dépassent 3 ha. Si les fermes sans information ressemblent aux autres, la surface totale serait de 560 à 640 ha.
+- **Emploi** : la médiane est d'1 ETP rémunéré (181 fermes connues), et 10 % des fermes dépassent 3 ETP. Le secteur emploierait 620 à 700 ETP rémunérés.
+- **Ancienneté** : l'année d'installation médiane est 2019. Moins de 10 % des fermes en activité ont démarré avant 2010, et près de 70 % ont moins de 10 ans. Ces chiffres ne portent que sur les fermes encore en activité : ils ne disent pas si le secteur grandit.
+
+**Bio certifié ou non.** Le mode de production est connu pour 294 fermes : 66 % sont certifiées bio, 27 % suivent le bio sans certification et 7 % sont conventionnelles (contre 84,8 % de fermes conventionnelles pour l'ensemble de l'agriculture wallonne). Les fermes bio non certifiées sont plus petites : 75 % cultivent moins de 0,70 ha, alors que 75 % des certifiées dépassent ce seuil.
+
+**Priorités de recherche.** Cent vingt maraîcher·ères ont répondu à la question ouverte. Trois thèmes ressortent nettement : la fertilité et la santé des sols (28 citations), les maladies et ravageurs (27) et le revenu et la rentabilité (25). Viennent ensuite la reconnaissance politique et l'outillage (16 chacun).
+
+```{ojs}
+//| echo: false
+d = FileAttachment("donnees.csv").csv({typed: true})
+viewof vue = Inputs.radio(new Map([["Fermes par province", "prov"], ["Priorités de recherche", "prio"]]),
+                          {value: "prov", label: "Afficher"})
+prov = d.filter(r => r.tableau === "provinces").map(r => {
+  const v = d.find(x => x.tableau === "provinces_validees" && x.variable === r.variable).valeur;
+  return [{variable: r.variable, statut: "Validée par la ferme", n: v}, {variable: r.variable, statut: "Recensement manuel", n: r.valeur - v}];
+}).flat()
+prio = d.filter(r => r.tableau === "priorites_recherche")
+vue === "prov"
+  ? Plot.plot({
+      width: 820, height: 300, marginLeft: 260, style: {fontSize: "13px"},
+      x: {label: "Fermes recensées", grid: true},
+      y: {label: null, domain: d3.groupSort(prov, v => -d3.sum(v, r => r.n), r => r.variable)},
+      color: {domain: ["Validée par la ferme", "Recensement manuel"], range: ["#2a7a4b", "#b9d3c0"], legend: true},
+      marks: [Plot.barX(prov, {y: "variable", x: "n", fill: "statut", title: r => `${r.variable} · ${r.statut} : ${r.n}`}), Plot.ruleX([0])]
+    })
+  : Plot.plot({
+      width: 820, height: 380, marginLeft: 330, marginRight: 40, style: {fontSize: "13px"},
+      x: {label: "Répondant·es citant le thème (sur 120)", grid: true},
+      y: {label: null, domain: d3.sort(prio, r => -r.valeur).map(r => r.variable)},
+      marks: [Plot.barX(prio, {y: "variable", x: "valeur", fill: r => r.valeur >= 25 ? "#e6a817" : "#f3d79a"}),
+              Plot.text(prio, {y: "variable", x: "valeur", text: "valeur", dx: 10}), Plot.ruleX([0])]
+    })
+```
+
+*Source : rapport du recensement 2026 (Tableau 1 et figure 7). Les valeurs de la figure 7 ont été lues sur le graphique.*
+
+::: {.callout-note appearance="simple" icon=false}
+**Voir aussi :** [la plateforme du recensement](https://recensement.maraichage-wallonie.be) (liste et carte des fermes) · [Viabilité des maraîchers : canaux de vente](../2022-viabilite-circuits-courts/index.qmd) · [Mesurer la viabilité des fermes maraîchères](../2022-indicateurs-viabilite/index.qmd)
+:::
+
+## Méthode d'analyse
+
+Les résultats sont descriptifs : médianes, distributions et parts calculées sur les fermes dont l'information est connue. Les totaux du secteur (surface, ETP) sont extrapolés aux 377 fermes. Les auteurs les accompagnent d'un intervalle de confiance à 95 %, calculé sans les deux fermes d'environ 50 ha. Les réponses à la question ouverte ont été regroupées en grands thèmes et comptées. Seule la main-d'œuvre rémunérée est présentée : les ETP non rémunérés (stagiaires, aide familiale) ont été jugés peu fiables.
+
+## Limites
+
+- **Réponses partielles.** Selon l'indicateur, l'information est connue pour 48 à 77 % des fermes. Les fermes qui ont répondu ne sont peut-être pas représentatives, et les extrapolations supposent qu'elles le sont.
+- **Le caractère « diversifié » est déclaré**, pas vérifié. La campagne 2027 demandera de cocher les catégories de légumes cultivées.
+- La surface demandée est la **surface brute** (avec tournières et passe-pieds), sans distinguer plein champ et abris.
+- Les priorités de recherche sont sans doute **influencées par la personne qui pose la question** (un chercheur en agronomie). Certain·es maraîcher·ères ont rappelé que les enjeux sont aussi politiques, économiques et sociaux.
+- L'écart de surface entre fermes bio certifiées et non certifiées est dit « significatif », mais le rapport ne précise pas le test utilisé.
+
+{{< include /_includes/ressources.qmd >}}

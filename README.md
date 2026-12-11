@@ -79,7 +79,7 @@ dans `tomates/corrections.csv`).
 ## Vocabulaire contrôlé (pour que les filtres restent propres)
 
 **Thèmes** : Paillage · Gestion de l'eau · Fertilisation · Couverts végétaux · Travail du sol ·
-Variétés · Santé du sol · Protection des cultures · Adventices · Associations de cultures · Suivi des cultures · Qualité nutritionnelle · Économie · Conditions de travail · Commercialisation
+Variétés · Santé du sol · Protection des cultures · Adventices · Associations de cultures · Suivi des cultures · Qualité nutritionnelle · Économie · Conditions de travail · Commercialisation · Structure du secteur
 
 **Cultures** : utiliser le nom commun au singulier (Tomate, Laitue, Carotte, Poireau, Courge, Chou…).
 
