@@ -1,0 +1,85 @@
+---
+title: "Prélever des légumes pour mesurer leur teneur en vitamine C"
+date: 2026-12-11
+objectif: "Comparer la vitamine C de vos légumes à celle d'autres fermes ou des supermarchés, en envoyant au laboratoire des échantillons bien choisis et bien conservés, puis la traduire en coût pour le consommateur."
+categories: [Qualité nutritionnelle, Économie]
+difficulte: Avancé
+duree: "≈ 1 h par date de prélèvement, puis analyse en laboratoire"
+cout: "Analyse en laboratoire [À COMPLÉTER : prix indicatif par échantillon]"
+periode: "En pleine saison, quand les légumes comparés sont disponibles partout (septembre dans notre étude)"
+auteurs: "PEPA Lab, d'après l'article de Nicolas Biot et al. (2026)"
+sources: "Biot et al. (2026), PLOS ONE, sections « Sampling procedure », « Extraction process » et « Daily intake of vitamin C »"
+---
+
+{{< include /_includes/protocole-identite.qmd >}}
+
+## À quoi ça sert
+
+Les maraîcher·ères de la coopérative « Maraîchers en Condroz » voulaient savoir si leurs légumes contiennent plus de vitamine C que ceux des supermarchés. Ce protocole explique comment **choisir, prélever et conserver** les légumes pour qu'une analyse en laboratoire permette une comparaison honnête. Il montre aussi comment **traduire le résultat en euros** : combien coûte au consommateur l'apport journalier recommandé de vitamine C avec vos légumes, comparé aux autres.
+
+La mesure de la vitamine C se fait en laboratoire (chromatographie HPLC) : c'est pourquoi le protocole est classé **Avancé**. La partie terrain, elle, est simple.
+
+## Matériel
+
+- Des **sacs ou caisses** étiquetés, un par lieu et par légume
+- Une **glacière** avec des blocs réfrigérants, pour un transport au frais et à l'abri de la lumière
+- Un **laboratoire** qui dose la vitamine C par HPLC (notre étude a travaillé avec la plateforme MOCA de l'UCLouvain), contacté **avant** le prélèvement
+- La [fiche de relevé](fiche-releve.csv)
+
+## Étapes
+
+1. **Choisir les légumes et la question.** Dans notre étude : tomate et salade, comparées entre 5 fermes maraîchères d'une coopérative et 6 supermarchés de la région, en bio et en conventionnel. Les légumes de supermarché devaient venir de Belgique (ou des Pays-Bas à défaut), pour éviter un effet du climat.
+2. **Comparer des légumes semblables.** Visez le même type (par exemple la tomate ronde standard) et **notez la variété** quand vous la connaissez. Sinon, la variété peut expliquer une partie des écarts.
+3. **Prendre 6 légumes par lieu**, à chaque date. Notez la date de récolte et le stade de maturité quand vous les connaissez. Dans notre étude, les salades des fermes étaient récoltées le matin même.
+4. **Répéter le prélèvement à une semaine d'intervalle** (deux dates : 16 et 23 septembre 2025 dans notre étude). Les teneurs varient beaucoup d'un lot à l'autre, même dans un même lieu : une seule date ne suffit pas.
+5. **Transporter immédiatement au laboratoire**, au frais et à l'abri de la lumière. La vitamine C s'abîme vite, surtout dans les salades.
+6. **Laisser le laboratoire préparer les échantillons.** Dans notre étude, les 6 légumes de chaque lieu étaient regroupés au hasard en **3 échantillons de 2 légumes**. Les salades étaient gardées à −20 °C et les tomates à 4 °C, puis analysées **dans la semaine**.
+7. **Demander les deux résultats**, en mg pour 100 g de matière fraîche :
+   - l'**acide ascorbique** (AA), la forme « réduite » ;
+   - la **vitamine C totale** (AA + DHA, la forme oxydée).
+8. **Calculer le coût de l'apport journalier.** Notez le prix de vente au kilo (pour une salade vendue à la pièce, divisez par son poids ; notre étude a supposé 500 g par salade). Puis :
+
+   > **coût pour 110 mg (€) = prix (€/kg) × 110 ÷ (teneur en vitamine C (mg/100 g) × 10)**
+
+   Exemple : une tomate à 4 €/kg qui contient 24 mg/100 g. 110 mg demandent 110 ÷ 24 × 100 ≈ 460 g de tomates, soit 4 × 0,46 ≈ **1,83 €**. 110 mg par jour est la référence du Conseil Supérieur de la Santé utilisée dans l'article.
+
+## Fiche de relevé
+
+Téléchargez la [fiche de relevé (CSV)](fiche-releve.csv), avec une ligne par échantillon envoyé au laboratoire. Les colonnes de résultats (`aa_mg_100g`, `vitc_totale_mg_100g`) se remplissent au retour du laboratoire, puis `cout_110mg_euros` avec la formule de l'étape 8.
+
+{{< include /_includes/kobo.qmd >}}
+
+## Lire les résultats
+
+- **Repères de notre étude** (septembre 2025, Cœur de Condroz) : la vitamine C totale des salades était **2,65 fois plus élevée** dans les fermes de la coopérative qu'en supermarché, et **près de 2 fois plus élevée** en bio qu'en conventionnel. Pour les tomates, l'écart fermes / supermarchés était plus faible (**1,2 fois**) et le bio ne faisait pas de différence nette.
+- **En euros** : l'apport journalier de vitamine C coûtait **6,33 €** avec les salades des fermes contre **12,01 €** en supermarché, et **1,85 €** contre **1,92 €** avec les tomates. Le bio restait plus cher, mais l'écart de prix se réduisait une fois la vitamine C prise en compte.
+- **La salade perd sa vitamine C plus vite que la tomate.** Dans les salades, plus d'un tiers de la vitamine C était déjà sous forme oxydée (DHA), contre 6 % dans les tomates. La littérature citée rapporte que des feuilles de salade perdent 35 à 86 % de leur acide ascorbique en 10 jours à 4 °C.
+- **Ne concluez pas trop vite sur les causes.** Variété, maturité à la récolte, durée de stockage et pratiques culturales jouent toutes : une comparaison de ce type montre une différence, pas son origine.
+
+## Erreurs fréquentes
+
+- **Comparer des variétés ou des types différents** (mesclun contre laitue pommée) sans le noter.
+- **Ne prélever qu'une seule fois** : les teneurs varient fortement d'un lot à l'autre.
+- **Attendre avant l'analyse** ou laisser les légumes au chaud ou à la lumière.
+- **Ignorer la date de récolte et la maturité** : sans elles, impossible d'expliquer les écarts.
+- **Ne regarder que l'acide ascorbique** : dans notre étude, les écarts sur les salades venaient surtout de la forme oxydée (DHA).
+- **Généraliser** : un résultat obtenu sur quelques fermes et magasins d'un territoire ne vaut pas pour toute la Wallonie.
+
+## Dans nos essais
+
+En septembre 2025, avec la coopérative « Maraîchers en Condroz » et le Parc naturel du Cœur de Condroz, nous avons comparé 156 tomates et 132 salades de 5 fermes maraîchères et de 6 supermarchés. Les légumes de la coopérative contenaient plus de vitamine C, surtout les salades. Résultats complets : [Biot et al. (2026), PLOS ONE](https://doi.org/10.1371/journal.pone.0351599).
+
+## Ressources en ligne
+
+Pour aller plus loin, une sélection de ressources de référence. Elles sont gérées par d'autres organismes : leur contenu peut changer.
+
+- [Article complet : Biot et al. (2026), PLOS ONE (en anglais)](https://doi.org/10.1371/journal.pone.0351599)
+- [Données et code d'analyse de l'étude (GitHub)](https://github.com/biotnicolas/paper_vitC_2026)
+- [Recommandations nutritionnelles pour la Belgique (Conseil Supérieur de la Santé, avis 9285)](https://www.health.belgium.be/fr/avis-9285-recommandations-nutritionnelles-pour-la-belgique-2016)
+- [Apports en vitamine C de la population belge et valeurs de référence (Sciensano, en anglais)](https://www.sciensano.be/en/results-national-food-consumption-survey-2022-2023/micronutrients-vitamins/vitamin-c)
+- [Table Ciqual : teneurs de référence des aliments, dont la vitamine C (Anses)](https://www.anses.fr/fr/content/la-table-de-composition-nutritionnelle-du-ciqual)
+- [Plateforme d'analyses MOCA (UCLouvain)](https://uclouvain.be/fr/plateformes-technologiques/moca.html)
+
+## Sources
+
+- Biot N., Dallemagne R., Dierge E., Dendoncker N., Lobet G. (2026). *Vitamin C in salads and tomatoes is higher in a short food supply chain than in supermarkets, while organic production's influence varies with crop and supply chain: A Belgian case study.* PLOS ONE. Sections « Sampling procedure » et « Extraction process » (méthode), « Results » (repères et coûts), « Discussion » (stockage, variétés, maturité) et « Limitations ».

@@ -222,6 +222,29 @@ FORMS["sondes-humidite-sol"] = {
 }
 
 
+FORMS["prelevement-legumes-vitamine-c"] = {
+    "title": "Prélèvement de légumes pour la vitamine C – PEPA Lab",
+    "survey": ENTETE + [
+        {"type": "select_one type_lieu", "name": "type_lieu", "label": "Type de lieu", "required": "yes"},
+        {"type": "select_one production", "name": "mode_production", "label": "Mode de production", "required": "yes"},
+        {"type": "text", "name": "legume", "label": "Légume", "required": "yes"},
+        {"type": "text", "name": "variete", "label": "Variété ou type (si connu)"},
+        {"type": "date", "name": "date_recolte", "label": "Date de récolte (si connue)"},
+        {"type": "text", "name": "maturite", "label": "Stade de maturité (si connu)"},
+        {"type": "integer", "name": "nb_legumes", "label": "Nombre de légumes prélevés", "default": "6", "constraint": ". > 0"},
+        {"type": "decimal", "name": "prix_euros_kg", "label": "Prix de vente (€/kg)", "constraint": ". >= 0"},
+        {"type": "image", "name": "photo_lot", "label": "Photo du lot (facultatif)"},
+    ] + FIN,
+    "choices": [
+        ("type_lieu", "ferme", "Ferme", None),
+        ("type_lieu", "supermarche", "Supermarché", None),
+        ("type_lieu", "autre", "Autre (marché, magasin…)", None),
+        ("production", "bio", "Bio", None),
+        ("production", "conv", "Conventionnel", None),
+    ],
+}
+
+
 def ecrire(dossier, cle, f):
     wb = Workbook()
     entete = Font(bold=True, color="FFFFFF")
