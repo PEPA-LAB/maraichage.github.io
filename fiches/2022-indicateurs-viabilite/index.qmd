@@ -1,0 +1,114 @@
+---
+title: "Mesurer la viabilité des fermes maraîchères : 5 indicateurs"
+date: 2026-11-21
+annee: "2022"
+type: Article
+statut: Publié
+publication: "https://doi.org/10.3389/fsufs.2025.1608860"
+categories: [Économie]
+keywords: [viabilité, productivité du travail, valeur ajoutée, coûts de production, serres, diversité des cultures]
+kpi: "6 sur 17"
+kpi_label: "fermes rentables au salaire minimum"
+# image: photo.jpg                # [À COMPLÉTER : photo (sans visage identifiable sans accord)]
+# title-block-banner: photo.jpg
+resultat: "En payant chaque travailleur au salaire minimum, 6 fermes sur 17 restent bénéficiaires ; serres, diversité des légumes et ancienneté vont avec une meilleure viabilité."
+auteurs: "Benjamin Heine, Frédéric Gaspart, Nicolas Biot (article 2025)"
+author:
+  - name: "Benjamin Heine"
+    affiliation: "PEPA Lab – UCLouvain"
+  - name: "Frédéric Gaspart"
+    affiliation: "ELI – UCLouvain"
+  - name: "Nicolas Biot"
+    affiliation: "PEPA Lab – UCLouvain ; UNamur"
+lieu: "Cœur de Condroz (7 communes rurales), 17 fermes maraîchères de petite et moyenne surface"
+ressources:
+  memoire: "https://doi.org/10.3389/fsufs.2025.1608860"
+  donnees: "donnees.csv"
+  doi: "https://doi.org/10.5281/zenodo.XXXXXXX"
+  code: "analyse/analyse.R"
+---
+
+::: {.callout-tip appearance="simple" icon=false}
+## À retenir pour le terrain
+- **Calculer sa viabilité en se payant au salaire minimum** (2 000 €/mois par équivalent temps plein, bénévoles et stagiaires comptés à 50 %) donne une image plus juste que le bénéfice comptable. Sur 17 fermes, 6 restent bénéficiaires dans ce cas.
+- **Beaucoup de fermes sont proches de l'équilibre.** Sur 12 fermes, 8 sont à moins de 10 % de prix près du bénéfice estimé nul. En moyenne, il leur manque 4 806 € de chiffre d'affaires par an.
+- **Serres, diversité des légumes et années d'expérience** vont avec une meilleure productivité ou valeur ajoutée. La traction animale et une activité agricole complémentaire semblent réduire l'exposition aux chocs de prix (électricité, engrais, carburant).
+- Ce sont des données d'un an (2022), dans un seul territoire, sans données individuelles publiées. Les liens observés sont des corrélations, pas des preuves de cause à effet.
+:::
+
+## Question
+
+Quels indicateurs permettent d'évaluer la viabilité des fermes maraîchères de petite et moyenne surface ? Et quels facteurs influencent ces indicateurs ? L'étude prolonge, avec les données de 2022, le diagnostic participatif mené avec les maraîchers du Cœur de Condroz.
+
+## Dispositif
+
+| | |
+|---|---|
+| Territoire | Cœur de Condroz : 7 communes rurales (625 km², 55 880 habitants). Les légumes y occupent 1,9 % des surfaces cultivées |
+| Année | 2022 |
+| Fermes | 17 fermes, estimées être toutes les fermes maraîchères de petite et moyenne surface du territoire. Surface cultivée médiane 1,2 ha (0,15 à 4 ha), serres 0,12 ha, 37 types de légumes, 7 ans d'installation ; 13 en bio |
+| Méthode | Un entretien semi-directif d'environ 2 h par ferme, complété pour certaines par leur compte de résultats 2022 ; note de viabilité perçue de 1 à 7 |
+| Indicateurs | Productivité de la terre (chiffre d'affaires hors achat-revente par ha) ; productivité du travail (chiffre d'affaires par ETP) ; valeur ajoutée brute par travailleur ; bénéfice estimé avec salaire minimum imputé à tous ; indicateur de risque face aux chocs de prix |
+| Analyse | Analyse en composantes principales (ACP) et regroupement en profils (15 fermes) ; modèles linéaires sur variables log-transformées |
+
+## Résultats clés
+
+**Des performances très variées.** Le chiffre d'affaires médian est de 120 000 € par ferme, la productivité du travail de 46 841 € par ETP et celle de la terre de 57 996 € par ha. Les écarts entre fermes sont très grands. Le salaire que les maraîchers se versent est de 1 492 € par mois en médiane (11 réponses). Une fois chaque ETP payé au salaire minimum, le bénéfice estimé est négatif pour 11 fermes et positif pour 6. Pour les 12 fermes dont l'activité vise un revenu, le facteur médian à appliquer aux prix pour être à l'équilibre est de 1,01. Les bénévoles et stagiaires représentent 17 % de la main-d'œuvre.
+
+**Trois profils.** L'ACP distingue trois profils :
+
+- des fermes **peu viables** : petite structure, activité non destinée à dégager un revenu, ou exploitation arrêtée en 2023 ;
+- des fermes **viables et intensives** (3 fermes) : créées de zéro, en bio, avec davantage de serres ; forte productivité par hectare, mais exposées aux hausses de prix, surtout de l'électricité ;
+- des fermes **viables à faible risque** : plus mécanisées ou en traction animale, souvent avec une activité agricole complémentaire, moins productives par hectare.
+
+La note de viabilité perçue colle mal aux indicateurs. Sept maraîchers jugent leur viabilité sur la seule économie de la ferme, sept autres y incluent leur qualité de vie ou un salaire extérieur.
+
+**Facteurs liés à la viabilité.**
+
+- La **surface sous serre** et le **nombre de types de légumes** vont avec une productivité de la terre plus élevée.
+- Le nombre de légumes et les **années depuis l'installation** vont avec une valeur ajoutée plus élevée par travailleur.
+- Cultiver aussi des **grandes cultures** va avec une productivité du travail et une valeur ajoutée nettement plus faibles pour l'activité maraîchère.
+- La surface cultivée, le bio, l'achat-revente et la proximité des routes et des consommateurs n'ont pas d'effet significatif.
+
+**Coûts.** Les plants (4 921 € par an en moyenne) et le carburant (3 318 €) sont les premiers postes de coûts opérationnels. Une seule ferme paie son eau. Les huit postes suivis totalisent en moyenne environ 16 100 € par ferme, soit 13 % du chiffre d'affaires moyen. Ce calcul est fait sur les moyennes du Tableau 2.
+
+```{ojs}
+//| echo: false
+d = FileAttachment("donnees.csv").csv({typed: true})
+couts = d.filter(r => r.tableau === "couts")
+postes = d3.groupSort(couts.filter(r => r.statistique === "moyenne"), v => -v[0].valeur, r => r.variable)
+viewof stat = Inputs.radio(new Map([["Moyenne", "moyenne"], ["Médiane", "mediane"], ["Maximum", "max"]]),
+                           {value: "moyenne", label: "Statistique"})
+sel = couts.filter(r => r.statistique === stat)
+Plot.plot({
+  width: 820, height: 300, marginLeft: 140, marginRight: 80, style: {fontSize: "13px"},
+  x: {label: "Coût annuel par ferme (€, 2022)", grid: true, tickFormat: d => d.toLocaleString("fr-BE")},
+  y: {label: null, domain: postes},
+  marks: [
+    Plot.barX(sel, {y: "variable", x: "valeur", fill: r => r.flag ? "#d9a679" : "#2a7a4b",
+                    title: r => `${r.variable} : ${r.valeur.toLocaleString("fr-BE")} €${r.flag ? "\n" + r.flag : ""}`}),
+    Plot.text(sel, {y: "variable", x: "valeur", text: r => r.valeur.toLocaleString("fr-BE") + " €" + (r.flag ? " *" : ""), dx: 6, textAnchor: "start"}),
+    Plot.ruleX([0])
+  ]
+})
+```
+
+*Coûts opérationnels annuels des 17 fermes (Tableau 2 de l'article). Les valeurs individuelles ne sont pas publiées : seules les statistiques descriptives sont disponibles. \* Pesticides : la moyenne publiée dépasse le maximum, ce qui signale une erreur dans le tableau.*
+
+::: {.callout-note appearance="simple" icon=false}
+**Voir aussi :** [Viabilité des maraîchers : canaux de vente et enjeux de filière](../2022-viabilite-circuits-courts/index.qmd), qui porte en grande partie sur les mêmes fermes, en 2021 · [Conditions de travail en maraîchage](../2025-conditions-travail-maraichage/index.qmd)
+:::
+
+## Méthode d'analyse
+
+Les cinq indicateurs ont été combinés dans une ACP, puis les fermes ont été regroupées en trois profils. Deux fermes ont été exclues de cette étape, car 2022 n'était pas une année représentative pour elles. Les facteurs ont été testés par des modèles linéaires où toutes les variables quantitatives sont log-transformées. Leurs coefficients se lisent donc comme des élasticités : par exemple, environ +1 % de productivité de la terre pour +1 % de types de légumes. Le bénéfice estimé et l'indicateur de risque n'ont pas pu être modélisés, faute de structure claire. Le script de la fiche ne reproduit pas ces analyses, car les données individuelles ne sont pas publiées. Il décrit les coûts à partir du Tableau 2.
+
+## Limites
+
+- **Une seule année et un seul territoire**, avec 17 fermes. Les modèles reposent donc sur très peu d'observations et doivent être lus comme exploratoires.
+- Le **bénéfice estimé n'inclut pas l'amortissement** du matériel, très variable d'une ferme à l'autre (0 à 18 000 € par an). Les revenus en liquide non déclarés ne sont pas connus.
+- Le facteur 0,5 appliqué aux bénévoles et stagiaires a été validé avec quelques maraîchers, mais reste une convention.
+- Les chocs de prix de l'indicateur de risque sont calés sur la situation belge de 2022 (crise énergétique).
+- Quelques incohérences dans les tableaux publiés (voir le rapport de préparation).
+
+{{< include /_includes/ressources.qmd >}}

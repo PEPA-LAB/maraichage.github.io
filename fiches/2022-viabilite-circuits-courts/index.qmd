@@ -1,0 +1,119 @@
+---
+title: "Viabilité des maraîchers : canaux de vente et enjeux de filière"
+date: 2026-11-21
+annee: "2021–2022"
+type: Article
+statut: Publié
+publication: "https://doi.org/10.1080/21683565.2025.2597006"
+categories: [Économie, Commercialisation]
+keywords: [circuits courts, canaux de distribution, viabilité, achat-revente, coopérative, recherche-action]
+kpi: "97 %"
+kpi_label: "du chiffre d'affaires vendu en local"
+# image: photo.jpg                # [À COMPLÉTER : photo (sans visage identifiable sans accord)]
+# title-block-banner: photo.jpg
+resultat: "Les 18 maraîchers du Cœur de Condroz vendent 97 % de leur production localement, mais 4 sur 16 font moins de 11 € de chiffre d'affaires par heure."
+auteurs: "Nicolas Biot, Corentin Hecquet, Kevin Maréchal, Guillaume Lobet, Nicolas Dendoncker (article 2025)"
+author:
+  - name: "Nicolas Biot"
+    affiliation: "PEPA Lab – UCLouvain ; UNamur"
+  - name: "Corentin Hecquet"
+    affiliation: "ULiège"
+  - name: "Kevin Maréchal"
+    affiliation: "Gembloux Agro-Bio Tech – ULiège"
+  - name: "Guillaume Lobet"
+    affiliation: "PEPA Lab – UCLouvain"
+  - name: "Nicolas Dendoncker"
+    affiliation: "UNamur"
+lieu: "Cœur de Condroz (7 communes rurales), 18 fermes maraîchères"
+ressources:
+  memoire: "https://doi.org/10.1080/21683565.2025.2597006"
+  donnees: "donnees.csv"
+  doi: "https://doi.org/10.5281/zenodo.XXXXXXX"
+  code: "analyse/analyse.R"
+---
+
+::: {.callout-tip appearance="simple" icon=false}
+## À retenir pour le terrain
+- **Il n'y a pas de bon canal unique.** Chaque ferme combine de 1 à 8 canaux selon sa situation. En dehors des fermes centrées sur les marchés, toutes en utilisent au moins deux ou trois.
+- **L'achat-revente est fréquent** (15 fermes sur 18, jusqu'à 65 % du chiffre d'affaires). Il va avec un chiffre d'affaires plus élevé par travailleur, mais il pose une question d'éthique : les produits viennent souvent de grossistes.
+- **Paniers, restaurants et collectivités demandent beaucoup d'énergie pour peu de ventes**, selon les maraîchers interrogés. La coopérative locale aide à écouler les surplus, mais elle peut mettre les producteurs en concurrence sur les prix.
+- Le chiffre d'affaires et le bénéfice ne suffisent pas à juger la viabilité : certains maraîchers à faible revenu se disent satisfaits, d'autres mieux payés sont inquiets. Ce sont des données d'un seul territoire et d'une seule année (2021).
+:::
+
+## Question
+
+Quelles sont les caractéristiques des maraîchers du Cœur de Condroz et quels canaux de vente utilisent-ils ? Selon eux, quels problèmes la filière maraîchère rencontre-t-elle ? Et comment ces éléments pèsent-ils sur la viabilité de leurs fermes ? L'étude est la phase de diagnostic d'une recherche-action participative menée avec les maraîchers du territoire.
+
+## Dispositif
+
+| | |
+|---|---|
+| Territoire | Cœur de Condroz : 7 communes rurales du Condroz et de la Famenne (55 880 habitants, 625 km²). Les légumes n'y occupent que 632 ha sur 33 042 ha cultivés |
+| Période | Entretiens en 2021–2022 ; données économiques de l'année 2021 |
+| Fermes | 18 maraîchers, probablement tous ceux du territoire. 14 sur petite surface (< 2,5 ha, dont 11 en bio) et 4 sur moyenne surface (2,8 à 8,3 ha). Surface en légumes médiane 1 ha, 39 légumes différents en moyenne, installés depuis 8 ans en moyenne |
+| Méthode | Entretien semi-directif d'1 à 2 h, puis questionnaire : surfaces, heures de travail, chiffre d'affaires, bénéfice, part de chaque canal de vente |
+| Canaux | 10 canaux : vente à la ferme, marchés, paniers, coopératives locales, magasins locaux, horeca, institutions locales, grossistes, supermarchés, autres |
+| Validation | Résultats discutés lors d'un atelier avec 7 maraîchers ; rapport individuel relu avec chaque ferme |
+
+## Résultats clés
+
+**Vente locale.** En moyenne, 97 % du chiffre d'affaires est vendu par des canaux locaux. Les 3 % restants passent par des supermarchés ou des grossistes. Les stratégies sont très variées. Deux fermes ne vendent qu'à des professionnels, sans contact direct avec les consommateurs. Trois réalisent 75 % ou plus de leur chiffre d'affaires sur les marchés. Toutes les autres ont un magasin à la ferme, dont le poids varie de 15 à 90 % du chiffre d'affaires. Les fermes de moyenne surface s'appuient davantage sur les magasins locaux (30 % contre 7 %) et les supermarchés. Cette différence est nette mais non significative après correction pour tests multiples (voir Méthode).
+
+**Revenus et temps de travail.** Le chiffre d'affaires médian est de 125 833 € par ferme et de 29 205 € par équivalent temps plein (ETP). Le bénéfice avant impôts médian n'est que de 4 500 € (16 fermes ont répondu). Quatre fermes sur 16 font moins de 11 € de chiffre d'affaires par heure, soit près du salaire minimum agricole de 2021 (10,03 €/h). Aucune ne dépasse 9 € de bénéfice par heure. Les maraîchers travaillent en moyenne 59 h par semaine : 64 h en mai au pic de saison, 36 h en janvier. Le chiffre d'affaires par ETP augmente avec la part d'achat-revente (r = 0,59). Les maraîchers installés depuis longtemps cultivent de plus grandes surfaces (r = 0,60), et ils vendent moins en paniers (r = −0,51).
+
+**Enjeux de filière.** Les problèmes cités sont :
+
+- la qualité insuffisante des formations (10 maraîchers) ;
+- l'accès à la terre (9), faute de terres disponibles et à cause de leur prix ;
+- le manque de reconnaissance politique (7) ;
+- la difficulté de trouver une main-d'œuvre compétente qui reste (8) ;
+- le comportement des consommateurs, qui ne veulent pas multiplier les points d'achat et subissent la concurrence publicitaire des supermarchés.
+
+Seize maraîchers sur 18 souhaitent collaborer davantage entre eux. Une coopérative locale est le seul acteur commun, avec 10 maraîchers.
+
+```{ojs}
+//| echo: false
+d = FileAttachment("donnees.csv").csv({typed: true})
+canaux = ["Vente à la ferme", "Marchés", "Paniers", "Coopératives locales", "Magasins locaux",
+          "Horeca", "Institutions locales", "Grossistes", "Supermarchés", "Autres"]
+couleurs = ["#2a7a4b", "#7fbf7b", "#c2e0a3", "#e6b450", "#f3d79a", "#b07aa1", "#d4b9d0", "#6b7c93", "#3d4b5c", "#cfcfcf"]
+viewof vue = Inputs.radio(new Map([["Moyenne par type de ferme", "moy"], ["Ferme par ferme", "ferme"]]),
+                          {value: "moy", label: "Afficher"})
+moyennes = d3.flatRollup(d, v => d3.mean(v, r => r.part_ca), r => r.orientation, r => r.canal)
+  .map(([orientation, canal, part_ca]) => ({orientation, canal, part_ca}))
+ordreFermes = d3.sort(d.filter(r => r.canal === "Vente à la ferme"), r => r.orientation === "Moyenne surface", r => -r.part_ca).map(r => r.ferme)
+Plot.plot({
+  width: 820, height: vue === "moy" ? 230 : 520, marginLeft: vue === "moy" ? 120 : 60,
+  style: {fontSize: "13px"},
+  x: {label: "Part du chiffre d'affaires (%)", domain: [0, 100], grid: true},
+  y: {label: null, domain: vue === "moy" ? ["Petite surface", "Moyenne surface"] : ordreFermes},
+  color: {domain: canaux, range: couleurs, legend: true},
+  marks: [
+    vue === "moy"
+      ? Plot.barX(moyennes, Plot.stackX({x: "part_ca", y: "orientation", fill: "canal", order: canaux,
+          title: r => `${r.orientation}\n${r.canal} : ${r.part_ca.toFixed(1)} %`}))
+      : Plot.barX(d, Plot.stackX({x: "part_ca", y: "ferme", fill: "canal", order: canaux,
+          title: r => `${r.ferme} (${r.orientation})\n${r.canal} : ${r.part_ca} %`})),
+    Plot.ruleX([0])
+  ]
+})
+```
+
+*Part du chiffre d'affaires légumes 2021 par canal (survoler une barre pour le détail). Petite surface : 14 fermes ; moyenne surface : 4 fermes (F05, F07, F11, F17). Source : annexe de données de l'article.*
+
+::: {.callout-note appearance="simple" icon=false}
+**Voir aussi :** [Conditions de travail en maraîchage : points durs et solutions](../2025-conditions-travail-maraichage/index.qmd), une enquête menée sur le même territoire en 2024–2025.
+:::
+
+## Méthode d'analyse
+
+Les entretiens ont été retranscrits et codés par analyse thématique inductive (logiciel QualCoder). « (n = …) » indique le nombre de maraîchers ayant exprimé une même idée. Les données du questionnaire sont décrites par des statistiques simples. Des corrélations de Spearman ne sont rapportées que si |r| > 0,5, vu le petit effectif. Petites et moyennes fermes ont été comparées par des tests de Wilcoxon. En recalculant ces tests à partir des données publiées, les p-values du tableau de l'annexe F correspondent aux valeurs **avant** correction de Holm. Après correction, la différence pour les magasins locaux et les supermarchés n'est plus significative (p ≈ 0,08) : il faut la lire comme une tendance.
+
+## Limites
+
+- **Un territoire, une année** (2021), et 18 fermes, dont seulement 4 de moyenne surface. Les résultats décrivent cette population et ne se généralisent pas.
+- Le **bénéfice avant impôts** est un mauvais indicateur du revenu réel. Il dépend du statut de la ferme, des investissements et des stratégies fiscales, et 6 maraîchers se versent en plus un salaire non compté. Deux fermes n'ont pas communiqué leurs chiffres économiques.
+- Les corrélations sont exploratoires et ne prouvent pas de lien de cause à effet.
+- 6 entretiens n'ont pas été enregistrés (seulement des notes manuscrites).
+
+{{< include /_includes/ressources.qmd >}}

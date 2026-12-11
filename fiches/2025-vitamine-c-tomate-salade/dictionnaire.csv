@@ -1,0 +1,16 @@
+colonne,description,unite,type,valeurs_possibles,source
+legume,Légume analysé,,texte,Tomate ; Salade,Data_set.xlsx (legume)
+lieu,Lieu d'achat anonyme (L01-L08 supermarchés ; L09-L13 fermes de la coopérative ; un même supermarché peut avoir un lieu bio et un lieu conventionnel),,texte,L01 à L13,Data_set.xlsx (lieu) ; article Table 1
+circuit,Type de circuit,,texte,Coopérative (circuit court) ; Supermarché (circuit long),Data_set.xlsx (type_magasin)
+production,Mode de production,,texte,Bio ; Conventionnel,Data_set.xlsx (type_production)
+semaine,Semaine d'échantillonnage,,entier,1 ; 2,Data_set.xlsx (semaine)
+date,Date d'échantillonnage,,date,2025-09-16 ; 2025-09-23,Article (Sampling procedure)
+echantillon,Échantillon composite (2 légumes poolés) du lot lieu × semaine,,texte,a ; b ; c,Data_set.xlsx (Pool)
+mesure,"Forme dosée : vitamine C totale (avec réduction DTT, AA + DHA) ou acide ascorbique seul (sans DTT)",,texte,Vitamine C totale ; Acide ascorbique ; Acide ascorbique (salade congelée),Data_set.xlsx (dtt)
+vitamine_c,Concentration mesurée par HPLC,mg/100 g de matière fraîche,nombre,0.37 à 41.3,Data_set.xlsx (conc_vitaminec)
+matiere_seche,Teneur en matière sèche (fraction ; unité supposée),fraction,nombre,0.035 à 0.11,Data_set.xlsx (pourcentage_MS)
+variete,Type ou variété indiqué,,texte,,Data_set.xlsx (variete)
+info_variete,Information complémentaire,,texte,,Data_set.xlsx
+couleur,Couleur (en français),,texte,,Data_set.xlsx
+saison,Année d'échantillonnage,,texte,2025,Article
+flag,Lignes exclues de l'analyse de l'article et raison,,texte,,Script Paper_vitC_2026.R

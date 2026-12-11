@@ -1,0 +1,109 @@
+---
+title: "Vitamine C : les légumes de la coopérative face aux supermarchés"
+date: 2026-12-11
+annee: "2025"
+type: Article
+statut: Publié
+publication: "https://doi.org/10.1371/journal.pone.0351599"
+culture: "Tomate"
+categories: [Qualité nutritionnelle, Commercialisation, Tomate, Laitue]
+keywords: [vitamine C, circuit court, supermarché, bio, coopérative, qualité nutritionnelle]
+kpi: "×2,6"
+kpi_label: "de vitamine C dans les salades de la coop"
+# image: photo.jpg                # [À COMPLÉTER : photo (sans visage identifiable sans accord)]
+# title-block-banner: photo.jpg
+resultat: "Les salades de la coopérative contiennent 2,6 fois plus de vitamine C que celles des supermarchés ; pour la tomate, l'écart est de 20 %."
+auteurs: "Nicolas Biot, Rio Dallemagne, Emeline Dierge, Nicolas Dendoncker, Guillaume Lobet (article 2026)"
+author:
+  - name: "Nicolas Biot"
+    affiliation: "PEPA Lab – UCLouvain ; UNamur"
+  - name: "Rio Dallemagne"
+    affiliation: "UCLouvain"
+  - name: "Emeline Dierge"
+    affiliation: "UCLouvain"
+  - name: "Nicolas Dendoncker"
+    affiliation: "UNamur"
+  - name: "Guillaume Lobet"
+    affiliation: "PEPA Lab – UCLouvain"
+lieu: "Cœur de Condroz : 5 fermes de la coopérative Maraîchers en Condroz et 6 supermarchés"
+ressources:
+  memoire: "https://doi.org/10.1371/journal.pone.0351599"
+  donnees: "donnees.csv"
+  doi: "https://doi.org/10.5281/zenodo.XXXXXXX"
+  code: "analyse/analyse.R"
+---
+
+::: {.callout-tip appearance="simple" icon=false}
+## À retenir pour le terrain
+- **Les salades de la coopérative contiennent 2,6 fois plus de vitamine C** que celles des supermarchés, et les salades bio 2 fois plus que les conventionnelles. La salade bio de la coopérative en contient 5 fois plus que la salade conventionnelle de supermarché.
+- **Pour la tomate, l'écart est plus faible** (+20 % pour la coopérative). Le bio ne fait la différence que dans la coopérative : la tomate bio de la coopérative contient 53 % de vitamine C en plus que la tomate bio de supermarché.
+- **Rapportée à la vitamine C, la salade de la coopérative revient moins cher** : environ 6,30 € pour couvrir les besoins d'une journée, contre 12 € en supermarché. Ce calcul est indicatif et n'a pas été testé statistiquement.
+- C'est un seul mois (septembre 2025), une seule vitamine, et les variétés, la date de récolte et le stockage n'étaient pas contrôlés. L'étude montre une différence, pas sa cause.
+:::
+
+## Question
+
+Les légumes de la coopérative contiennent-ils plus de vitamine C que ceux des supermarchés, et le bio fait-il une différence ? La question vient des maraîchers de la coopérative **Maraîchers en Condroz** et du Parc naturel Cœur de Condroz, dans le cadre d'une recherche-action participative. Les maraîchers avaient choisi les légumes et validé le protocole, en sachant que les résultats seraient publiés quels qu'ils soient.
+
+## Dispositif
+
+| | |
+|---|---|
+| Lieux d'achat | 5 fermes de la coopérative (3 bio de petite surface, 2 conventionnelles de moyenne surface) et 6 supermarchés dans un rayon de 20 km. Un supermarché qui vend du bio et du conventionnel compte pour deux lieux, soit 13 lieux en tout |
+| Dates | 16 et 23 septembre 2025 ; salades de la coopérative récoltées le matin même |
+| Légumes | Tomate (ronde de préférence) et salade (feuille de chêne, mesclun, frisée, pommée, mélanges). Toutes d'origine belge ou néerlandaise, sans contrôle de la variété |
+| Échantillons | 6 légumes par lieu et par semaine, regroupés deux à deux en 3 échantillons composites, soit 78 échantillons de tomate et 66 de salade |
+| Mesures | Vitamine C totale (acide ascorbique + forme oxydée DHA) et acide ascorbique seul, dosés par HPLC (plateforme MOCA, UCLouvain), en mg/100 g de produit frais |
+| Prix | Prix d'achat relevés pour estimer le coût de 110 mg de vitamine C (apport journalier recommandé) |
+
+## Résultats clés
+
+**Salade.** Les salades de la coopérative contiennent en moyenne 2,65 fois plus de vitamine C totale que celles des supermarchés (p = 0,005). Les salades bio en contiennent 1,97 fois plus que les conventionnelles (p = 0,03). Les deux effets s'additionnent : la salade bio de la coopérative contient 13,2 mg/100 g en moyenne estimée, la salade conventionnelle de supermarché 2,5 mg/100 g (rapport ×5,2, p = 0,004). L'écart vient surtout de la forme oxydée (DHA) : l'acide ascorbique seul ne diffère pas significativement entre groupes.
+
+**Tomate.** La tomate de la coopérative contient 20 % de vitamine C en plus que celle des supermarchés. C'est une tendance (p = 0,09). L'effet du bio dépend du circuit (interaction p = 0,03). Dans la coopérative, la tomate bio dépasse la conventionnelle (29,6 contre 21,7 mg/100 g). En supermarché, c'est l'inverse (19,4 contre 23,1 mg/100 g). La seule différence nette est entre tomates bio : coopérative ×1,53 par rapport au supermarché (p = 0,03). Les auteurs y voient un indice de « conventionnalisation » du bio dans les circuits longs, sans pouvoir le vérifier.
+
+**Prix.** Une salade coûtait en moyenne 2,68 € à la coopérative contre 1,91 € en supermarché. Mais pour obtenir 110 mg de vitamine C, il faut compter 6,33 € avec les salades de la coopérative et 12,01 € en supermarché. Pour la tomate, le coût est presque identique (1,85 € contre 1,92 €).
+
+```{ojs}
+//| echo: false
+d = FileAttachment("donnees.csv").csv({typed: true})
+viewof legume = Inputs.radio(["Salade", "Tomate"], {value: "Salade", label: "Légume"})
+viewof mesure = Inputs.radio(["Vitamine C totale", "Acide ascorbique"], {value: "Vitamine C totale", label: "Mesure"})
+sel = d.filter(r => r.legume === legume && r.mesure === mesure && !r.flag)
+  .map((r, i) => ({...r, xpos: (r.production === "Bio" ? 0 : 1) + ((i * 0.6180339) % 1 - 0.5) * 0.5}))
+moy = d3.flatRollup(sel, v => d3.mean(v, r => r.vitamine_c), r => r.circuit, r => r.production)
+  .map(([circuit, production, m]) => ({circuit, production, m, x: production === "Bio" ? 0 : 1}))
+Plot.plot({
+  width: 820, height: 400, marginTop: 45, marginBottom: 40, style: {fontSize: "13px"},
+  fx: {label: null, domain: ["Coopérative (circuit court)", "Supermarché (circuit long)"]},
+  x: {domain: [-0.6, 1.6], ticks: [0, 1], tickFormat: t => t === 0 ? "Bio" : "Conventionnel", label: null},
+  y: {label: `${mesure} (mg/100 g)`, grid: true, zero: true},
+  color: {domain: ["Bio", "Conventionnel"], range: ["#2a7a4b", "#c9b37e"], legend: true},
+  marks: [
+    Plot.rectY(moy, {fx: "circuit", x1: r => r.x - 0.4, x2: r => r.x + 0.4, y: "m", fill: "production", fillOpacity: 0.85,
+      title: r => `Moyenne ${r.production} : ${r.m.toFixed(1)} mg/100 g`}),
+    Plot.dot(sel, {fx: "circuit", x: "xpos", y: "vitamine_c", r: 3, fill: "#333", fillOpacity: 0.5,
+      title: r => `${r.lieu} · semaine ${r.semaine} · ${r.vitamine_c.toFixed(1)} mg/100 g`}),
+    Plot.ruleY([0])
+  ]
+})
+```
+
+*Barres : moyenne brute des échantillons ; points : échantillons composites (survoler pour le lieu et la semaine). Les moyennes de l'article, estimées par le modèle, peuvent différer légèrement. Données : dépôt GitHub de l'article.*
+
+::: {.callout-note appearance="simple" icon=false}
+**Pour aller plus loin :** [le mémoire d'Oriane Dallemagne (2026)](../../documents/2026-vitamine-c-dallemagne.pdf), à l'origine de l'étude · [le code et les données originaux (GitHub)](https://github.com/biotnicolas/paper_vitC_2026) · [Viabilité des maraîchers : canaux de vente](../2022-viabilite-circuits-courts/index.qmd), qui étudie la même coopérative
+:::
+
+## Méthode d'analyse
+
+Pour chaque légume, la concentration en vitamine C a été log-transformée puis analysée par un modèle linéaire mixte. Les effets fixes sont le circuit, le mode de production, leur interaction et la semaine. Les effets aléatoires sont le lieu et le lot (lieu × semaine), car les trois échantillons d'un même lot ne sont pas indépendants. Les effets ont été testés par ANOVA (degrés de liberté de Kenward-Roger), puis les groupes comparés deux à deux avec emmeans. Les résultats s'expriment donc en rapports (×2,65, +20 %). Le script de la fiche refait ces modèles à partir de `donnees.csv` et retrouve exactement les valeurs publiées.
+
+## Limites
+
+- **Observation, pas expérience.** Les variétés, la maturité à la récolte et la durée de stockage n'étaient pas contrôlées, et ces informations n'existent pas pour les supermarchés. L'écart peut donc venir de la variété, de la fraîcheur ou des pratiques, sans qu'on puisse trancher.
+- **Petit échantillon** : 5 fermes d'une seule coopérative, 6 supermarchés, 2 semaines en septembre. La variabilité entre lots d'un même lieu est forte. Plusieurs écarts ne sont que des tendances (p entre 0,05 et 0,1).
+- **Une seule vitamine** et deux légumes. Le calcul de prix suppose des salades de 500 g de même taille partout. Il est tiré vers le haut par un mesclun à 13,75 €/kg (1,56 € par salade sans lui).
+- Les résultats valent pour le Cœur de Condroz et ne se généralisent pas à toute la Wallonie.
+
+{{< include /_includes/ressources.qmd >}}

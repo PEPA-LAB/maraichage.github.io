@@ -1,0 +1,107 @@
+---
+title: "Conditions de travail en maraîchage : points durs et solutions"
+date: 2026-11-20
+annee: "2024–2025"
+type: Mémoire
+statut: Préliminaire
+categories: [Conditions de travail, Économie]
+keywords: [pénibilité, temps de travail, ergonomie, charge administrative, manutention, recherche-action]
+kpi: "18"
+kpi_label: "étapes critiques recensées"
+# image: photo.jpg                # [À COMPLÉTER : photo (sans visage identifiable sans accord)]
+# title-block-banner: photo.jpg
+resultat: "Dans 14 fermes du Cœur de Condroz, la manutention et l'administratif pèsent le plus ; les maraîchers ont déjà mis en place 60 solutions concrètes."
+auteurs: "Augustin Peeters (mémoire 2025)"
+encadrement: "Guillaume Lobet ; co-promoteur : Nicolas Biot"
+author:
+  - name: "Augustin Peeters"
+    affiliation: "PEPA Lab – UCLouvain"
+lieu: "Cœur de Condroz et communes voisines (province de Namur), 14 fermes maraîchères"
+ressources:
+  memoire: "../../documents/2025-conditions-travail-peeters.pdf"
+  donnees: "donnees.csv"
+  doi: "https://doi.org/10.5281/zenodo.XXXXXXX"
+  code: "analyse/analyse.R"
+---
+
+::: {.callout-tip appearance="simple" icon=false}
+## À retenir pour le terrain
+- **Porter est la première source de pénibilité physique** : caisses, sacs, livraisons. Elle est citée dans 10 fermes sur 14. Des solutions simples existent : caisses standardisées sur roulettes, zones de travail rapprochées, gerbeur électrique, hayon sur la camionnette.
+- **L'administratif est l'étape la plus critique** (8 fermes) : chronophage, désagréable et source de stress. Les solutions citées sont un moment fixe chaque semaine et un logiciel de gestion.
+- **La vente prend du temps et use le moral** (7 fermes). Séparer les rôles vente / production et faire tourner les responsables de vente soulage.
+- C'est une enquête qualitative dans un seul territoire, du point de vue des maraîcher·ères (pas des salarié·es). Les chiffres indiquent ce qui revient souvent, pas une fréquence représentative.
+:::
+
+## Question
+
+Quels sont les défis communs, les étapes critiques et les solutions dans les conditions de travail des petits et moyens maraîchers du Cœur de Condroz ? Comment leurs stratégies contribuent-elles à améliorer ces conditions ? La question vient des maraîchers eux-mêmes, lors d'un atelier de recherche-action en janvier 2024 : « On est en train de se détruire pour les autres ».
+
+## Dispositif
+
+| | |
+|---|---|
+| Territoire | Parc naturel du Cœur de Condroz (6 communes rurales, province de Namur), élargi à Andenne et Houyet ; sols limoneux caillouteux, relief accidenté |
+| Période | Entretiens de mi-octobre 2024 à mi-février 2025, en intersaison |
+| Fermes | 14 fermes maraîchères : 9 sur petite surface (bio agroécologique, 0,15 à 1,35 ha) et 5 sur moyenne surface (2,5 à 5,2 ha), quasi toutes en circuits courts |
+| Méthode | Un entretien compréhensif par ferme (35 min à 3 h) autour de deux questions ouvertes : quelles étapes sont critiques, et quelles stratégies ont été mises en place ? |
+| Analyse | Codage des entretiens (logiciel QualCoder), d'abord à partir des catégories des maraîchers, puis selon une grille de 16 variables issue de la littérature, en 3 dimensions : temps de travail, pénibilité physique, pénibilité psychologique |
+| Cadre | Recherche-action participative de Nicolas Biot (UCLouvain) avec les maraîchers du territoire |
+
+## Résultats clés
+
+**Temps de travail.** Les activités de production sont jugées chronophages dans 10 fermes. Il s'agit surtout de la gestion manuelle de l'enherbement : désherbage sous serre, entretien des passe-pieds, éclaircissage des carottes et oignons. S'y ajoutent l'irrigation (3 fermes) et le travail du sol en traction animale (2). L'administratif (comptabilité, PAC, facturation, engagement de personnel) et la commercialisation (livraisons, marchés jusqu'à trois fois par semaine, vente au magasin) pèsent chacun dans 8 fermes.
+
+**Pénibilité physique.** La manutention de charges lourdes est citée dans 10 fermes. Un maraîcher porte encore des sacs de pommes de terre de 25 kg, quand la limite recommandée qu'il cite est de 15 kg. Suivent les efforts soutenus (9 fermes, surtout le travail du sol peu mécanisé sur terrain caillouteux ou en pente) et les postures contraignantes à la récolte et à la plantation (8). Deux maraîcher·ères ont dû être opéré·es pour des problèmes de santé liés au travail.
+
+**Pénibilité psychologique.** Le stress (7 fermes) vient de la météo, de la rentabilité, de la logistique de vente et de l'administratif. Les tâches désagréables (7) sont d'abord administratives. Quatre fermes décrivent un surmenage dû à l'accumulation des « casquettes ».
+
+**Étapes critiques et solutions.** Les 18 étapes critiques identifiées sont menées par le travail administratif, la commercialisation, la logistique de transport, la météo, l'enherbement et la préparation du sol. Pour 14 d'entre elles, les maraîchers ont déjà testé des solutions, 60 au total (tableau ci-dessous). Quatre étapes restent sans réponse : les ressources financières, la production de plants, la communication et la phase d'installation. Malgré ces difficultés, une grande majorité des maraîcher·ères se disent satisfait·es de leur travail.
+
+```{ojs}
+//| echo: false
+d = FileAttachment("donnees.csv").csv({typed: true})
+couleurs = ({domain: ["Temps de travail", "Pénibilité physique", "Pénibilité psychologique"],
+            range: ["#6baed6", "#e7969c", "#8cc5bd"]})
+viewof vue = Inputs.radio(new Map([["Défis communs", "defi"], ["Étapes critiques", "etape_critique"]]),
+                          {value: "defi", label: "Afficher"})
+lignes = vue === "defi"
+  ? d.filter(r => r.type === "defi").map(r => ({...r, libelle: r.variable}))
+  : Array.from(d3.rollup(d.filter(r => r.type === "etape_critique"),
+        v => ({n_fermes: d3.max(v, r => r.n_fermes), dimension: v.find(r => r.n_fermes === d3.max(v, x => x.n_fermes)).dimension}),
+        r => r.etape), ([libelle, o]) => ({libelle, ...o}))
+Plot.plot({
+  marginLeft: 340, height: 40 + 26 * lignes.length, width: 820, style: {fontSize: "13px"},
+  x: {domain: [0, 14], grid: true, label: "Nombre de fermes (sur 14)"},
+  y: {label: null, domain: d3.sort(lignes, r => -r.n_fermes).map(r => r.libelle)},
+  color: {...couleurs, legend: true},
+  marks: [
+    Plot.barX(lignes, {y: "libelle", x: "n_fermes", fill: "dimension", tip: true}),
+    Plot.text(lignes, {y: "libelle", x: "n_fermes", text: "n_fermes", dx: 10}),
+    Plot.ruleX([0])
+  ]
+})
+```
+
+*Défis : nombre de fermes où le défi a été cité. Étapes critiques : effectif le plus élevé parmi les défis associés à l'étape (une ferme peut être comptée pour plusieurs défis), couleur = dimension de ce défi. Source : mémoire, p. 32–41.*
+
+```{ojs}
+//| echo: false
+s = FileAttachment("solutions.csv").csv({typed: true})
+viewof etape = Inputs.select(["Toutes les étapes", ...new Set(s.map(r => r.etape))], {label: "Étape critique"})
+sel = s.filter(r => r.solution && (etape === "Toutes les étapes" || r.etape === etape))
+sel.length === 0 ? html`<p><em>Aucune solution citée par les maraîcher·ères pour cette étape.</em></p>` : html`<table class="table table-sm"><thead><tr><th style="width:30%">Étape</th><th>Solution mise en place par des maraîcher·ères</th></tr></thead>
+<tbody>${sel.map(r => html`<tr><td>${r.etape}</td><td>${r.solution}</td></tr>`)}</tbody></table>`
+```
+
+## Méthode d'analyse
+
+Les entretiens ont été pris en notes, enregistrés puis retranscrits et codés. Un premier codage part des catégories exprimées par les maraîcher·ères ; un second les confronte à une grille de 16 variables tirée de la sociologie du travail et des études agroécologiques. Les résultats sont des **nombres de fermes** citant chaque défi : il n'y a pas de test statistique, l'échantillon étant un recensement quasi complet des petites et moyennes fermes maraîchères du territoire et non un échantillon aléatoire. Les solutions ont ensuite été comparées à la littérature, autour de 5 axes : organisation, ergonomie, stratégies culturales, mécanisation et collaboration.
+
+## Limites
+
+- **Seul le point de vue des maraîcher·ères** a été recueilli, pas celui des salarié·es, à qui une partie de la pénibilité est souvent déléguée. Dans les fermes en couple, une seule personne a parfois été interrogée.
+- Les entretiens ont eu lieu **en intersaison** : les difficultés du pic de saison peuvent être sous-estimées.
+- C'est une démarche qualitative : les effectifs indiquent ce qui revient, pas une fréquence généralisable. Les catégories et leur interprétation dépendent aussi des enquêteurs.
+- **Un seul territoire**, avec ses sols caillouteux, son relief et ses circuits de vente. Les fermes sont par ailleurs très hétérogènes (surface, mécanisation, expérience).
+
+{{< include /_includes/ressources.qmd >}}

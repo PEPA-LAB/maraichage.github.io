@@ -1,35 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://pepa-lab.github.io/maraichage/fiches/2026-paillage-epinard-laitue/index.html</loc>
-    <lastmod>2026-11-17T20:13:53.181Z</lastmod>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/prelevement-sol-analyse/index.html</loc>
+    <lastmod>2026-11-20T06:33:56.902Z</lastmod>
   </url>
   <url>
-    <loc>https://pepa-lab.github.io/maraichage/fiches/2024-irrigation-tomate/index.html</loc>
-    <lastmod>2026-11-17T20:13:53.171Z</lastmod>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/besoins-eau-etc/index.html</loc>
+    <lastmod>2026-11-20T13:42:15.376Z</lastmod>
   </url>
   <url>
-    <loc>https://pepa-lab.github.io/maraichage/index.html</loc>
-    <lastmod>2026-11-17T20:00:25.410Z</lastmod>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/vess-test-beche/index.html</loc>
+    <lastmod>2026-11-20T06:33:56.918Z</lastmod>
   </url>
   <url>
-    <loc>https://pepa-lab.github.io/maraichage/a-propos.html</loc>
-    <lastmod>2026-11-17T20:00:25.406Z</lastmod>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/sondes-humidite-sol/index.html</loc>
+    <lastmod>2026-11-20T13:42:15.389Z</lastmod>
   </url>
   <url>
-    <loc>https://pepa-lab.github.io/maraichage/donnees.html</loc>
-    <lastmod>2026-11-17T20:00:25.407Z</lastmod>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/prelevement-legumes-vitamine-c/index.html</loc>
+    <lastmod>2026-12-11T12:51:28.461Z</lastmod>
   </url>
   <url>
-    <loc>https://pepa-lab.github.io/maraichage/themes.html</loc>
-    <lastmod>2026-11-17T20:00:25.411Z</lastmod>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles.html</loc>
+    <lastmod>2026-11-18T17:36:26.716Z</lastmod>
   </url>
   <url>
-    <loc>https://pepa-lab.github.io/maraichage/fiches/2025-oyas-chou/index.html</loc>
-    <lastmod>2026-11-17T20:13:53.175Z</lastmod>
+    <loc>https://pepa-lab.github.io/maraichage/fiches/2025-conditions-travail-maraichage/index.html</loc>
+    <lastmod>2026-11-20T14:35:26.744Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/fiches/2022-indicateurs-viabilite/index.html</loc>
+    <lastmod>2026-11-21T05:48:23.768Z</lastmod>
   </url>
   <url>
     <loc>https://pepa-lab.github.io/maraichage/fiches/2025-paillage-epinard-oignon/index.html</loc>
-    <lastmod>2026-11-17T20:13:53.178Z</lastmod>
+    <lastmod>2026-11-19T13:21:36.603Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/fiches/2025-oyas-chou/index.html</loc>
+    <lastmod>2026-11-20T13:42:14.918Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/index.html</loc>
+    <lastmod>2026-11-20T07:00:50.702Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/a-propos.html</loc>
+    <lastmod>2026-11-20T07:07:37.878Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/fiches.html</loc>
+    <lastmod>2026-11-20T07:00:50.686Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/donnees.html</loc>
+    <lastmod>2026-11-18T17:20:55.192Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/themes.html</loc>
+    <lastmod>2026-11-18T17:20:55.196Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/fiches/2025-vitamine-c-tomate-salade/index.html</loc>
+    <lastmod>2026-12-11T17:25:17.693Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/fiches/2024-irrigation-tomate/index.html</loc>
+    <lastmod>2026-11-18T17:38:25.292Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/fiches/2022-viabilite-circuits-courts/index.html</loc>
+    <lastmod>2026-11-21T05:04:12.114Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/fiches/2026-paillage-epinard-laitue/index.html</loc>
+    <lastmod>2026-11-20T13:42:14.920Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/tomates/index.html</loc>
+    <lastmod>2026-11-20T07:07:37.888Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/infiltration-tube/index.html</loc>
+    <lastmod>2026-11-20T06:33:56.893Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/rendement-echantillons/index.html</loc>
+    <lastmod>2026-11-20T13:41:56.441Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/oyas-installation/index.html</loc>
+    <lastmod>2026-11-20T13:41:52.350Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/adventices-couverture/index.html</loc>
+    <lastmod>2026-11-20T06:33:56.888Z</lastmod>
+  </url>
+  <url>
+    <loc>https://pepa-lab.github.io/maraichage/protocoles/stabilite-agregats/index.html</loc>
+    <lastmod>2026-11-20T06:33:56.912Z</lastmod>
   </url>
 </urlset>
