@@ -1,0 +1,46 @@
+tableau,variable,valeur,unite,n_fermes_info,saison,source,flag
+provinces,Brabant wallon,62,fermes recensées,377,2026,"Rapport, Tableau 1 (p. 6)",
+provinces_validees,Brabant wallon,39,fermes validées,201,2026,"Rapport, Tableau 1 (p. 6)",
+provinces,Hainaut,91,fermes recensées,377,2026,"Rapport, Tableau 1 (p. 6)",
+provinces_validees,Hainaut,43,fermes validées,201,2026,"Rapport, Tableau 1 (p. 6)",
+provinces,Liège,95,fermes recensées,377,2026,"Rapport, Tableau 1 (p. 6)",
+provinces_validees,Liège,52,fermes validées,201,2026,"Rapport, Tableau 1 (p. 6)",
+provinces,Luxembourg,45,fermes recensées,377,2026,"Rapport, Tableau 1 (p. 6)",
+provinces_validees,Luxembourg,21,fermes validées,201,2026,"Rapport, Tableau 1 (p. 6)",
+provinces,Namur,64,fermes recensées,377,2026,"Rapport, Tableau 1 (p. 6)",
+provinces_validees,Namur,33,fermes validées,201,2026,"Rapport, Tableau 1 (p. 6)",
+provinces,Bruxelles,15,fermes recensées,377,2026,"Rapport, Tableau 1 (p. 6)",
+provinces_validees,Bruxelles,10,fermes validées,201,2026,"Rapport, Tableau 1 (p. 6)",
+provinces,Communes à facilités (Brabant flamand),5,fermes recensées,377,2026,"Rapport, Tableau 1 (p. 6)",
+provinces_validees,Communes à facilités (Brabant flamand),3,fermes validées,201,2026,"Rapport, Tableau 1 (p. 6)",
+mode_production,Bio certifié,66,% des fermes,294,2026,"Rapport, section 3.5 et figure 5 (p. 10-11)",
+mode_production,« Bio » non certifié,27,% des fermes,294,2026,"Rapport, section 3.5 et figure 5 (p. 10-11)",
+mode_production,Conventionnel,7,% des fermes,294,2026,"Rapport, section 3.5 et figure 5 (p. 10-11)",
+priorites_recherche,"Fertilité, qualité, santé des sols",28,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+priorites_recherche,Maladies et ravageurs des cultures,27,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+priorites_recherche,"Revenu, rentabilité",25,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+priorites_recherche,Reconnaissance politique et aide institutionnelle,16,maraîcher·ères citant le thème,120,2026,"Rapport, p. 13 (texte : 16 évocations)",
+priorites_recherche,"Outillage, matériel, mécanisation",16,maraîcher·ères citant le thème,120,2026,"Rapport, p. 13 (texte : 16 évocations)",
+priorites_recherche,"Vente, commercialisation, débouchés",14,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+priorites_recherche,Sensibilisation de la population,14,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+priorites_recherche,"Pollution (PFAS, métaux lourds…)",12,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+priorites_recherche,Qualité nutritive des légumes,10,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+priorites_recherche,Sélection variétale,9,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+priorites_recherche,Amendements,8,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+priorites_recherche,Couverts végétaux,7,maraîcher·ères citant le thème,120,2026,"Rapport, figure 7 (p. 13)",valeur lue sur la figure (barres alignées sur des entiers)
+chiffres_cles,Fermes recensées,377,fermes,377,2026,"Rapport, p. 5",
+chiffres_cles,Communes avec au moins une ferme,188,communes,377,2026,"Rapport, p. 5",
+chiffres_cles,Fermes validées par les maraîcher·ères,201,fermes,377,2026,"Rapport, p. 5",
+chiffres_cles,Communes confirmant l'absence de ferme,14,communes,377,2026,"Rapport, p. 5",
+chiffres_cles,Cessations d'activité signalées (2021-2026),21,fermes,377,2026,"Rapport, p. 6",
+chiffres_cles,Surface cultivée médiane,0.8,ha,224,2026,"Rapport, p. 6",
+chiffres_cles,Surface cultivée totale connue,390,ha,224,2026,"Rapport, p. 7",
+chiffres_cles,"Surface totale estimée, borne basse",560,ha,377,2026,"Rapport, p. 7",
+chiffres_cles,"Surface totale estimée, borne haute",640,ha,377,2026,"Rapport, p. 7",
+chiffres_cles,ETP rémunérés médian,1,ETP,181,2026,"Rapport, p. 8",
+chiffres_cles,ETP rémunérés total connu,320,ETP,181,2026,"Rapport, p. 8",
+chiffres_cles,"ETP totaux estimés, borne basse",620,ETP,377,2026,"Rapport, p. 8",
+chiffres_cles,"ETP totaux estimés, borne haute",700,ETP,377,2026,"Rapport, p. 8",
+chiffres_cles,Année d'installation médiane,2019,année,234,2026,"Rapport, p. 9-10",
+chiffres_cles,Seuil de surface bio certifié / non certifié,0.7,ha,201,2026,"Rapport, p. 11",
+chiffres_cles,Répondants à la question sur la recherche,120,maraîcher·ères,377,2026,"Rapport, p. 12",

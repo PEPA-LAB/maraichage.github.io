@@ -1,0 +1,9 @@
+colonne,description,unite,type,valeurs_possibles,source
+tableau,Groupe de chiffres,,texte,provinces ; provinces_validees ; mode_production ; priorites_recherche ; chiffres_cles,
+variable,Province ; mode de production ; thème de recherche ou indicateur,,texte,,Rapport
+valeur,Valeur,voir unite,nombre,,Rapport
+unite,Unité de la valeur,,texte,,Rapport
+n_fermes_info,Nombre de fermes (ou de répondant·es) sur lequel porte la valeur,,entier,120 à 377,Rapport
+saison,Année de la campagne de recensement,,texte,2026,Rapport
+source,Page ou figure du rapport,,texte,,
+flag,Remarque (valeur lue sur une figure),,texte,,
